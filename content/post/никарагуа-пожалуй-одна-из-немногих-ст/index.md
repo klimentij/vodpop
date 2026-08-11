@@ -9,6 +9,6 @@ cover:
 
 Хочу показать ее родителям, хочу, чтобы приехали в гости друзья и мы разделили восторги от этой страны. Давненько нас так не цепляло
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240409.jpg)
+![Additional Photo](images/456240409.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240410.jpg)
+![Additional Photo](images/456240410.jpg)

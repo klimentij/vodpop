@@ -9,6 +9,6 @@ cover:
 
 Совершенно внезапно поехали на Ко Самет, проехали весь остров на квадроцикле и искупались в невероятно чистом море.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/325393796.jpg)
+![Additional Photo](images/325393796.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/325393797.jpg)
+![Additional Photo](images/325393797.jpg)

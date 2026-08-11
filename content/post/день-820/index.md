@@ -41,18 +41,18 @@ cover:
 
 Ну и да, мы поставили пока что наш рекорд по набору высоты - 4884 метра, и без головной боли. Можно сказать, что программа акклиматизация сработала успешно.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241048.jpg)
+![Additional Photo](images/456241048.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241049.jpg)
+![Additional Photo](images/456241049.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241050.jpg)
+![Additional Photo](images/456241050.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241051.jpg)
+![Additional Photo](images/456241051.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241052.jpg)
+![Additional Photo](images/456241052.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241053.jpg)
+![Additional Photo](images/456241053.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241054.jpg)
+![Additional Photo](images/456241054.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241055.jpg)
+![Additional Photo](images/456241055.jpg)

@@ -13,20 +13,20 @@ Monte Albán - поселение в долине Oaxaca, расположенн
 
 Но я лучше вернусь к теме повествования: Монте-Альбан является самым первым городом в Мезоамерике и на протяжении почти тысячи лет играл значительную роль как социо-политический и экономический центр Сапотекской цивилизации. Он был основан примерно в 500 г. до н.э., но спустя тысячелетие потерял свое политическое значение и затем был заброшен, так же как и его северный собрат - Теотиуакан. Повторное заселение города имело место быть в колониальный период, и оставила след в археологической истории этого места. Надо сказать, что древние поселенцы, кем бы они не были, выбрали отличное место: оно находится на возвышенности, и с пирамид открывается потрясающий вид на долину и горы. Нам повезло с погодой - Климу удалось сделать яркие и сочные фотографии этого места, на которое мы выделили незаслуженно мало времени: всего полтора часа. При желании тут можно провести все три, но мы не ожидали такого транспортного коллапса, и немного спешили к другой достопримечательности Оахаки.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456239890.jpg)
+![Additional Photo](images/456239890.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456239891.jpg)
+![Additional Photo](images/456239891.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456239892.jpg)
+![Additional Photo](images/456239892.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456239893.jpg)
+![Additional Photo](images/456239893.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456239894.jpg)
+![Additional Photo](images/456239894.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456239895.jpg)
+![Additional Photo](images/456239895.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456239896.jpg)
+![Additional Photo](images/456239896.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456239897.jpg)
+![Additional Photo](images/456239897.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456239898.jpg)
+![Additional Photo](images/456239898.jpg)

@@ -21,10 +21,10 @@ cover:
 
 Но они клевые, вы же видите 😍
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241014.jpg)
+![Additional Photo](images/456241014.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241015.jpg)
+![Additional Photo](images/456241015.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241016.jpg)
+![Additional Photo](images/456241016.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241017.jpg)
+![Additional Photo](images/456241017.jpg)

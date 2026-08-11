@@ -11,8 +11,8 @@ cover:
 
 <!--more--> шоу нам показалось глупой показухой, хотя тайцы визжали от восторга. В целом, на тварей можно посмотреть разок. Для галочки.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/312291879-1.jpg)
+![Additional Photo](images/312291879-1.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/312291877-1.jpg)
+![Additional Photo](images/312291877-1.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/312291876-1.jpg)
+![Additional Photo](images/312291876-1.jpg)

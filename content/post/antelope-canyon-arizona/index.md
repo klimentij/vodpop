@@ -9,12 +9,12 @@ cover:
 
 Квинтэссенция красоты
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456239495.jpg)
+![Additional Photo](images/456239495.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456239496.jpg)
+![Additional Photo](images/456239496.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456239497.jpg)
+![Additional Photo](images/456239497.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456239498.jpg)
+![Additional Photo](images/456239498.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456239499.jpg)
+![Additional Photo](images/456239499.jpg)

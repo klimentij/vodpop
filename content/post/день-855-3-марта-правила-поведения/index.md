@@ -41,6 +41,6 @@ cover:
 
 Так что, в зависимости от преподавателя в школе и страны, где обучались, ответ на вопрос, сколько континентов в мире, может сильно отличаться. От четырех до семи, и крепко надеюсь, что этот вопрос никому не доставался на «Как стать миллионером».
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241241.jpg)
+![Additional Photo](images/456241241.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241242.jpg)
+![Additional Photo](images/456241242.jpg)

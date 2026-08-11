@@ -69,18 +69,18 @@ cover:
 
 Наши попытки найти место были мукой, закончилось все тем, что Клим довез меня 100 км до Huaraz, вынес все вещи, мы пообедали, потом я оказалась в отеле, а Клим поехал обратно 100 км, чтобы вернуться в то место, которое ему приглянулось. О его приключениях будет отдельный пост, но забегая вперед, я могу с уверенностью сказать, что рада, что меня там не было.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241388.jpg)
+![Additional Photo](images/456241388.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241389.jpg)
+![Additional Photo](images/456241389.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241390.jpg)
+![Additional Photo](images/456241390.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241391.jpg)
+![Additional Photo](images/456241391.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241392.jpg)
+![Additional Photo](images/456241392.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241393.jpg)
+![Additional Photo](images/456241393.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241394.jpg)
+![Additional Photo](images/456241394.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241395.jpg)
+![Additional Photo](images/456241395.jpg)

@@ -27,12 +27,12 @@ cover:
 
 Диана, кстати, сама из Колумбии, и первый раз в жизни видела снег. Было очень интересно наблюдать за ее реакцией на происходящее.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240679.jpg)
+![Additional Photo](images/456240679.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240680.jpg)
+![Additional Photo](images/456240680.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240681.jpg)
+![Additional Photo](images/456240681.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240682.jpg)
+![Additional Photo](images/456240682.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240683.jpg)
+![Additional Photo](images/456240683.jpg)

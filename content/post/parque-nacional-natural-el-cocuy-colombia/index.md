@@ -11,18 +11,18 @@ cover:
 
 <!--more--> товы хоть в 10 слоев одежды завернуться!
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240662.jpg)
+![Additional Photo](images/456240662.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240663.jpg)
+![Additional Photo](images/456240663.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240664.jpg)
+![Additional Photo](images/456240664.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240665.jpg)
+![Additional Photo](images/456240665.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240666.jpg)
+![Additional Photo](images/456240666.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240667.jpg)
+![Additional Photo](images/456240667.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240668.jpg)
+![Additional Photo](images/456240668.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240669.jpg)
+![Additional Photo](images/456240669.jpg)

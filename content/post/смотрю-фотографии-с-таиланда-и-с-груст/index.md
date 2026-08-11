@@ -11,8 +11,8 @@ cover:
 
 <!--more-->
 
-http://vodpop.ru/dostoprimechatelnosti-chiang-maya-chast-tretya/
+/post/dostoprimechatelnosti-chiang-maya-chast-tretya/
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/355154584.jpg)
+![Additional Photo](images/355154584.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/355154585.jpg)
+![Additional Photo](images/355154585.jpg)

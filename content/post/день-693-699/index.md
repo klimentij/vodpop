@@ -35,12 +35,12 @@ cover:
 
 Надо добавить, что утром этот район выглядел вполне безобидно: ни дилеров на улицах, ни рок-бара, где почему-то сидели одни качки в черных косухах и пили пиво (где их девчонки, а?), ни шумной музыки, ни проституток. Тихо, безобидно, открыта куча лавочек, магазинчиков и ресторанов. Пожалуй, чтобы составить правильное впечатление, не стоит приезжать в Боготу ночью, лучше приберечь изучение города до светлого времени суток, и тогда он вам точно понравится. Как понравился и нам.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240697.jpg)
+![Additional Photo](images/456240697.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240698.jpg)
+![Additional Photo](images/456240698.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240699.jpg)
+![Additional Photo](images/456240699.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240700.jpg)
+![Additional Photo](images/456240700.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240701.jpg)
+![Additional Photo](images/456240701.jpg)

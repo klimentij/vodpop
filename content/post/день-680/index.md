@@ -19,8 +19,8 @@ cover:
 
 Мы в восторге! ❤
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240604.jpg)
+![Additional Photo](images/456240604.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240605.jpg)
+![Additional Photo](images/456240605.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240606.jpg)
+![Additional Photo](images/456240606.jpg)

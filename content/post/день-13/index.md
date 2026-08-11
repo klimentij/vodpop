@@ -13,12 +13,12 @@ cover:
 
 Велосипеды нам дали наши хостеры - супружеская пара Гейл и Джеймс, у которых мы остановились на целых три дня, хотя собирались только на два. Я благополучно перепутала даты и мы приехали на день раньше и стали неожиданными, но приятными гостями. Cape Elizabeth - небольшой городок, расположенный недалеко от портового Portland (Портланда), штат Maine (Мейн). Тут прекрасные виды, вкусные и недорогие морепродукты - мы даже купили устриц и моллюсков на развес за 5$. Ну и воздух, конечно. Лес, окруженный океаном - это восторг!
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/411056688.jpg)
+![Additional Photo](images/411056688.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/411056689.jpg)
+![Additional Photo](images/411056689.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/411056690.jpg)
+![Additional Photo](images/411056690.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/411056691.jpg)
+![Additional Photo](images/411056691.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/411056692.jpg)
+![Additional Photo](images/411056692.jpg)

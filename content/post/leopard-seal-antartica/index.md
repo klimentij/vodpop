@@ -17,12 +17,12 @@ cover:
 
 По-настоящему мы ощущаем Жизнь, когда мы на природе. Вдыхаем свежий воздух, смотрим на небо, развешиваем гамаки и наливаем в кружки горячий травяной чай. И просто сидим, смотрим, слушаем. Читаем книжку, хотя она, в силу того, что электронная, слегка нарушает Баланс. Тем не менее.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241352.jpg)
+![Additional Photo](images/456241352.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241353.jpg)
+![Additional Photo](images/456241353.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241354.jpg)
+![Additional Photo](images/456241354.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241355.jpg)
+![Additional Photo](images/456241355.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241356.jpg)
+![Additional Photo](images/456241356.jpg)

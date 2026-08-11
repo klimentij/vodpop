@@ -11,6 +11,6 @@ cover:
 
 <!--more--> Центральной Америки. Иссушенная красная земля без намека на асфальт, с колючими кустарниками вдоль дороги. Пожалуй, мы опоздали лет на 20, и по этой части у меня сожалений нет.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240156.jpg)
+![Additional Photo](images/456240156.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240157.jpg)
+![Additional Photo](images/456240157.jpg)

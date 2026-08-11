@@ -11,8 +11,8 @@ cover:
 
 <!--more--> оби - они неспешно чешут друг дружке спину, жгут костры, задумчиво смотрят в воду. Совсем как люди, только маленькие. От таких картин было даже немного не по себе, а накануне вечером я еще и случайно посмотрел концовку фильма "Планета обезьян"..
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/324031619.jpg)
+![Additional Photo](images/324031619.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/324031620.jpg)
+![Additional Photo](images/324031620.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/324031621.jpg)
+![Additional Photo](images/324031621.jpg)

@@ -11,6 +11,6 @@ cover:
 
 <!--more--> лись на 19 метров на коралловом рифе - красотища!
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/313390253.jpg)
+![Additional Photo](images/313390253.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/313390254.jpg)
+![Additional Photo](images/313390254.jpg)

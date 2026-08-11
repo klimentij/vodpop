@@ -35,6 +35,6 @@ cover:
 
 После отмокания в водичке кажется, что все эти долгие часы в дороге были как-будто бы не с нами, усталость и легкое раздражение ушли, словно и не было их.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240774.jpg)
+![Additional Photo](images/456240774.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240775.jpg)
+![Additional Photo](images/456240775.jpg)

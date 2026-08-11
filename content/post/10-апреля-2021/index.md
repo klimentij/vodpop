@@ -23,10 +23,10 @@ cover:
 
 Очень много интересных моментов, о которых нам тоже придется задуматься чуть позже, когда Тимофей начнет задавать соответствующие вопросы, пытаться самоидентифицироваться. Ну а пока у нас еще есть несколько лет в запасе.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241883.jpg)
+![Additional Photo](images/457241883.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241884.jpg)
+![Additional Photo](images/457241884.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241885.jpg)
+![Additional Photo](images/457241885.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241886.jpg)
+![Additional Photo](images/457241886.jpg)

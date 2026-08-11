@@ -23,14 +23,14 @@ cover:
 
 В общем, милота. Если у вас есть сомнения, надо ли при посещении Перу смотреть Valle Sagrado de los Incas, то мой ответ - однозначно надо! Даже нам, в общем-то негативно настроенным к популярным туристическим местам, куда возят автобусами организованные групы, тут понравилось.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241501.jpg)
+![Additional Photo](images/456241501.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241502.jpg)
+![Additional Photo](images/456241502.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241503.jpg)
+![Additional Photo](images/456241503.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241504.jpg)
+![Additional Photo](images/456241504.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241505.jpg)
+![Additional Photo](images/456241505.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241506.jpg)
+![Additional Photo](images/456241506.jpg)

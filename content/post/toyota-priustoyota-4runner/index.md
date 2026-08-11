@@ -15,4 +15,4 @@ P.S. стикер на панели Приуса - это спряжение и�
 
 <!--more--> на дорогах Аляски
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241012.jpg)
+![Additional Photo](images/456241012.jpg)

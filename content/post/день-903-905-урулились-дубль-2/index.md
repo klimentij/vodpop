@@ -35,8 +35,8 @@ cover:
 
 Потом мы шедеврально съездили на шиномонтаж, о чем уже был пост, и вот уже неделю мы живем в Куско, через пару дней планируя поехать отсюда в сторону Мачу-Пикчу, а потом по направлению Боливии, чтобы сделать визаран, обновив разрешение на машину, и продлив наше пребывание в Перу еще как минимум на 1,5 месяца.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241464.jpg)
+![Additional Photo](images/456241464.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241465.jpg)
+![Additional Photo](images/456241465.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241466.jpg)
+![Additional Photo](images/456241466.jpg)

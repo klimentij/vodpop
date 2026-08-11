@@ -11,6 +11,6 @@ cover:
 
 <!--more--> ельной девушкой \[id5003526|Марья Бузанова\], которая живет на Пхукете с мужем и маленькой дочкой Варей.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/318137064-1.jpg)
+![Additional Photo](images/318137064-1.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/318137065-1.jpg)
+![Additional Photo](images/318137065-1.jpg)

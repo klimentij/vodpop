@@ -9,6 +9,6 @@ cover:
 
 На фотках нам по 19 лет 😁
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241097.jpg)
+![Additional Photo](images/456241097.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241098.jpg)
+![Additional Photo](images/456241098.jpg)

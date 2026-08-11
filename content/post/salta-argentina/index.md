@@ -11,8 +11,8 @@ cover:
 
 <!--more--> . Сальта нас очаровала.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241673.jpg)
+![Additional Photo](images/457241673.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241674.jpg)
+![Additional Photo](images/457241674.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241675.jpg)
+![Additional Photo](images/457241675.jpg)

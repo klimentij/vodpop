@@ -43,18 +43,18 @@ cover:
 
 Ну и в качестве рекомендации, кому близка эта тема, советую посмотреть выпуски передачи "Наука 2.0". Потрясающая программа, которая рассказывает довольно сложные технические вещи доступным языком.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241611.jpg)
+![Additional Photo](images/457241611.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241612.jpg)
+![Additional Photo](images/457241612.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241613.jpg)
+![Additional Photo](images/457241613.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241614.jpg)
+![Additional Photo](images/457241614.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241615.jpg)
+![Additional Photo](images/457241615.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241616.jpg)
+![Additional Photo](images/457241616.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241617.jpg)
+![Additional Photo](images/457241617.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241618.jpg)
+![Additional Photo](images/457241618.jpg)

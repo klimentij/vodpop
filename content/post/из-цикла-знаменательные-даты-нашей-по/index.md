@@ -11,10 +11,10 @@ cover:
 
 <!--more--> Jeep Defender с прицепленной лодкой позади. Отстегнул ее, подцепил нас на наш трос, вытащил и посоветовал дальше не ехать, ибо дальше вода. Мы добрых дяденек послушали, аккуратненько развернулись и поехали обратно в кемпинг, отмывать машину. Клим пытался отмыть свои шлепки от этой вязи в речушке, но так там водятся крокодилы, процесс шел не очень и не без оглядки.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240142.jpg)
+![Additional Photo](images/456240142.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240143.jpg)
+![Additional Photo](images/456240143.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240144.jpg)
+![Additional Photo](images/456240144.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240145.jpg)
+![Additional Photo](images/456240145.jpg)

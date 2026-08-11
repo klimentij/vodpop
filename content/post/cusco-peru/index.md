@@ -13,12 +13,12 @@ cover:
 
 <!--more--> , никаких туристических накруток. Обед 5 солес (1,5$), плюшка 1 соль (0,30$), 4 помидорки 2 соль (0,60$). И 20 минут уверенной прогулки до исторического центра.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241469.jpg)
+![Additional Photo](images/456241469.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241470.jpg)
+![Additional Photo](images/456241470.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241471.jpg)
+![Additional Photo](images/456241471.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241472.jpg)
+![Additional Photo](images/456241472.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241473.jpg)
+![Additional Photo](images/456241473.jpg)

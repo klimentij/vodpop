@@ -31,6 +31,6 @@ Pijao - неизбалованный туризмом городок, где ч�
 
 Однако, мы еще не знали, как именно мы будем ехать до нашего жилья под Медельином, где пробудем до 8 сентября…
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240783.jpg)
+![Additional Photo](images/456240783.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240784.jpg)
+![Additional Photo](images/456240784.jpg)

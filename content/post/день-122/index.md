@@ -13,12 +13,12 @@ cover:
 
 Это были незабываемые 2 часа нашей жизни, и очень сложно поверить, что они действительно существовали. Когда ноги коснулись земли, мы сказали пилоту "спасибо" и побрели в машине, не в силах принять произошедшее с нами. Мне не хватит слов, чтобы описать радость от этого момента нашей жизни, и я очень рада, что мы разделили его вместе.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/427433623.jpg)
+![Additional Photo](images/427433623.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/427433624.jpg)
+![Additional Photo](images/427433624.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/427433625.jpg)
+![Additional Photo](images/427433625.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/427433626.jpg)
+![Additional Photo](images/427433626.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/427433627.jpg)
+![Additional Photo](images/427433627.jpg)

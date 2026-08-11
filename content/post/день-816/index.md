@@ -31,12 +31,12 @@ cover:
 
 А фото пока будут только с телефона: интернет здесь почти нулевой, полный кадр загрузить не удастся, да и свой ноутбук Клим оставил на материке :)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240852.jpg)
+![Additional Photo](images/456240852.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240853.jpg)
+![Additional Photo](images/456240853.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240854.jpg)
+![Additional Photo](images/456240854.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240855.jpg)
+![Additional Photo](images/456240855.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240856.jpg)
+![Additional Photo](images/456240856.jpg)

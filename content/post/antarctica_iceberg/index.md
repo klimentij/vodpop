@@ -11,18 +11,18 @@ cover:
 
 <!--more--> вероятной голубизны массивы айсбергов, что поражают своим величием.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241329.jpg)
+![Additional Photo](images/456241329.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241330.jpg)
+![Additional Photo](images/456241330.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241331.jpg)
+![Additional Photo](images/456241331.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241332.jpg)
+![Additional Photo](images/456241332.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241333.jpg)
+![Additional Photo](images/456241333.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241334.jpg)
+![Additional Photo](images/456241334.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241335.jpg)
+![Additional Photo](images/456241335.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241336.jpg)
+![Additional Photo](images/456241336.jpg)

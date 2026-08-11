@@ -11,6 +11,6 @@ cover:
 
 <!--more--> , собираются снять здесь дом, чтобы пожить и поработать с полгодика. Желаем вам всяческих успехов и хорошей погоды на новом месте! Спасибо за прекрасно проведенное время!
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/314774789.jpg)
+![Additional Photo](images/314774789.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/314774790.jpg)
+![Additional Photo](images/314774790.jpg)

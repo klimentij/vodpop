@@ -11,4 +11,4 @@ cover:
 
 <!--more--> безмятежную старость.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/322662467.jpg)
+![Additional Photo](images/322662467.jpg)

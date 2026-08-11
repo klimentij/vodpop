@@ -21,11 +21,11 @@ cover:
 
 Читайте наши заметки о других видах общественного транспорта в Бангкоке:
 
-[Такси, мото-такси и тук-туки](https://vodpop.ru/taxi-v-bangkoke/ "Такси в Бангкоке")
+[Такси, мото-такси и тук-туки](/post/taxi-v-bangkoke/ "Такси в Бангкоке")
 
-[Автобусы](https://vodpop.ru/avtobusi-v-bangkoke/ "Автобусы в Бангкоке")
+[Автобусы](/post/avtobusi-v-bangkoke/ "Автобусы в Бангкоке")
 
-[Лодки](https://vodpop.ru/lodki-v-bangkoke/ "Лодки в Бангкоке (Khlong boats)")
+[Лодки](/post/lodki-v-bangkoke/ "Лодки в Бангкоке (Khlong boats)")
 
 ## Наземное метро BTS Skytrain
 
@@ -72,7 +72,7 @@ cover:
 
 А вот и актуальная (на Октябрь 2013)  схема метро BTS Skytrain и подземного метро MRT (картинка кликабельна)
 
-[![BTS Bangkok](images/BTS-Bangkok.png)](https://vodpop.ru/wp-content/uploads/2013/10/BTS-Bangkok.png)
+[![BTS Bangkok](images/BTS-Bangkok.png)](images/BTS-Bangkok.png)
 
 Как правило, в вестибюле метро стоят банкоматы, так что если вы забыли снять деньги - это не проблема. Для российских карточек самый выгодный банк - AEON, он не берет комиссию за снятие.
 

@@ -9,6 +9,6 @@ cover:
 
 Традиционная поездка в Сергиев-Посад. Каждый раз когда в России, обязательно приезжаем сюда. Невероятной красоты и энергетики место!
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241872.jpg)
+![Additional Photo](images/457241872.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241873.jpg)
+![Additional Photo](images/457241873.jpg)

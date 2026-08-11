@@ -11,18 +11,18 @@ cover:
 
 <!--more--> , невероятное, неземное, удивительное, прекрасное - все это стрелой промчалось в наших головах и не покидало не секунды нашего пребывания внутри каньона. Я редко говорю такое, но это место абсолютно обязательно к посещению всеми, кто имеет такую возможность.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456239486.jpg)
+![Additional Photo](images/456239486.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456239487.jpg)
+![Additional Photo](images/456239487.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456239488.jpg)
+![Additional Photo](images/456239488.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456239489.jpg)
+![Additional Photo](images/456239489.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456239490.jpg)
+![Additional Photo](images/456239490.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456239491.jpg)
+![Additional Photo](images/456239491.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456239492.jpg)
+![Additional Photo](images/456239492.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456239493.jpg)
+![Additional Photo](images/456239493.jpg)

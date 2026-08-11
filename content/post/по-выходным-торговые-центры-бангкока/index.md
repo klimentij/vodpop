@@ -9,12 +9,12 @@ cover:
 
 По выходным торговые центры Бангкока заманивают посетителей как могут. Вчера ТЦ MBK дал волю тайским косплеерам - те устроили неплохое шоу с песнями и плясками
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/312199493.jpg)
+![Additional Photo](images/312199493.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/312199492.jpg)
+![Additional Photo](images/312199492.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/312199494.jpg)
+![Additional Photo](images/312199494.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/312199495.jpg)
+![Additional Photo](images/312199495.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/312199536.jpg)
+![Additional Photo](images/312199536.jpg)

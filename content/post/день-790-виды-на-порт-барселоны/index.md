@@ -31,10 +31,10 @@ cover:
 
 Ну и да, оглядываясь назад, я понимаю, что ничего бы не стала менять. Может, выучила бы английский на пару лет пораньше, но на этом, пожалуй, все.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240934.jpg)
+![Additional Photo](images/456240934.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240935.jpg)
+![Additional Photo](images/456240935.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240936.jpg)
+![Additional Photo](images/456240936.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240937.jpg)
+![Additional Photo](images/456240937.jpg)

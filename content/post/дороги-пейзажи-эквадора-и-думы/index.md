@@ -17,8 +17,8 @@ cover:
 
 А к чему я это вам пишу, я и сама не знаю :)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240867.jpg)
+![Additional Photo](images/456240867.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240868.jpg)
+![Additional Photo](images/456240868.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240869.jpg)
+![Additional Photo](images/456240869.jpg)

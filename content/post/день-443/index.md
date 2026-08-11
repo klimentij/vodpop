@@ -11,18 +11,18 @@ Palenque - древний город, построенный индейцами 
 
 <!--more--> опических джунглях мексиканского штата Чиапас не нашли эти древние сооружения. Мы пришли за полтора часа до закрытия, и хоть некоторые тропинки в джунгли были предусмотрительно закрыты, мы посмотрели большую часть древнего города, полазели по пирамидам, заглянули внутрь парочки из них. После посещения мне стало интересно узнать побольше, и я посмотрела документальный фильм про Palenque и цивилизацию Майя. Так получилось, что пока я смотрела, то узнала о десятке интересных мест, куда теперь мне очень хочется заглянуть. Цивилизация Майя распространялась на современные Мексику, Гватемалу, Белиз и Гондурас. Я решила, что раз уж отмечаю руины на карте, так почему бы сразу не отметить все точки по странам: дело сделано. Теперь у нас готов план на несколько месяцев вперед!
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456239992.jpg)
+![Additional Photo](images/456239992.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456239993.jpg)
+![Additional Photo](images/456239993.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456239994.jpg)
+![Additional Photo](images/456239994.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456239995.jpg)
+![Additional Photo](images/456239995.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456239996.jpg)
+![Additional Photo](images/456239996.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456239997.jpg)
+![Additional Photo](images/456239997.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456239998.jpg)
+![Additional Photo](images/456239998.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456239999.jpg)
+![Additional Photo](images/456239999.jpg)

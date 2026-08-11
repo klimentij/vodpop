@@ -19,10 +19,10 @@ cover:
 
 Лапушки они, игривые, грациозные и немного бесстрашные: к нам подплывали совсем не боясь.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241102.jpg)
+![Additional Photo](images/456241102.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241103.jpg)
+![Additional Photo](images/456241103.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241104.jpg)
+![Additional Photo](images/456241104.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241105.jpg)
+![Additional Photo](images/456241105.jpg)

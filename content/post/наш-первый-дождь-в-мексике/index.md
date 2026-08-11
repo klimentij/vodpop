@@ -9,6 +9,6 @@ cover:
 
 История о разбитой коленке в картинках.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456239762.jpg)
+![Additional Photo](images/456239762.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456239763.jpg)
+![Additional Photo](images/456239763.jpg)

@@ -9,8 +9,8 @@ cover:
 
 Вид с горы Monserrate в Боготе - один из канонических, и не зря каждый турист, посещающий столицу Колумбии, обязательно поднимается сюда, чтобы посмотреть на город. Красиво, что еще сказать.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240713.jpg)
+![Additional Photo](images/456240713.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240714.jpg)
+![Additional Photo](images/456240714.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240715.jpg)
+![Additional Photo](images/456240715.jpg)

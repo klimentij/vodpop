@@ -11,6 +11,6 @@ cover:
 
 <!--more--> атилетнюю бобриху с мягкой шерсткой и спокойным характером. Средняя продолжительность жизни этих очаровательных животных - 25 лет. Кстати, на территории Заповедника живет несколько сотен бобров - в свое время их отсюда расселяли по другим частям нашей Родины.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/328378376.jpg)
+![Additional Photo](images/328378376.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/328378377.jpg)
+![Additional Photo](images/328378377.jpg)

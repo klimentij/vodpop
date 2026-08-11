@@ -11,6 +11,6 @@ cover:
 
 <!--more--> ner'а, я бы не стала. Сфотографировать с безопасного расстояния, а потом переключиться на более очаровательных представителей животного мира — вот мой рецепт.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241591.jpg)
+![Additional Photo](images/457241591.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241592.jpg)
+![Additional Photo](images/457241592.jpg)

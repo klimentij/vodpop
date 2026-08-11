@@ -41,18 +41,18 @@ cover:
 
 Я даже думала вести анонимный блог, как вела когда-то, но хочется, чтобы люди знали мой бэкграунд, понимали, о чем я говорю, когда пишу, что "я устала от передвижений/я устала сидеть на одном месте". Так что пока пишу тут, а там кто знает.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241367.jpg)
+![Additional Photo](images/456241367.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241368.jpg)
+![Additional Photo](images/456241368.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241369.jpg)
+![Additional Photo](images/456241369.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241370.jpg)
+![Additional Photo](images/456241370.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241371.jpg)
+![Additional Photo](images/456241371.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241372.jpg)
+![Additional Photo](images/456241372.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241373.jpg)
+![Additional Photo](images/456241373.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241374.jpg)
+![Additional Photo](images/456241374.jpg)

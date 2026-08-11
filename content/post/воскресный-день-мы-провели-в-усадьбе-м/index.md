@@ -11,6 +11,6 @@ cover:
 
 <!--more--> ы 20 века здесь располагается военный клинический санаторий, куда иногда приезжают дедушка и бабушка Климентия. В теплое время года здесь открыта лодочная станция, и можно покататься по озеру на катамаране или просто посидеть на пристани и покормить уток
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/341086063.jpg)
+![Additional Photo](images/341086063.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/341086064.jpg)
+![Additional Photo](images/341086064.jpg)

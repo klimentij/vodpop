@@ -11,8 +11,8 @@ cover:
 
 <!--more--> а Мексики по футболу. Уже упомянуто было, что мексиканцам не нужны поводы для веселья, они готовы на ровном месте пуститься в пляс, поэтому представьте себе воодушевление фанатов команды-победителя! Праздновали до самого утра, конечно) Победитель - Chivas из Гвадалахары, и народные гуляния в их родном городе попали во все выпуски новостей: на улицы вышли тысячи фанатов, и распевая песни ходили по улицам и махали флагами :) Уфф)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456239780.jpg)
+![Additional Photo](images/456239780.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456239781.jpg)
+![Additional Photo](images/456239781.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456239782.jpg)
+![Additional Photo](images/456239782.jpg)

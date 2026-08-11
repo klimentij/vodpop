@@ -45,8 +45,8 @@ cover:
 
 Если говорить о главном достижении к 30 годам, то это однозначно будут люди, которые меня окружают. И любовь, которую дарят они, и я отвечаю взаимностью. Надеюсь, что и много лет спустя это останется неизменным. Я постараюсь.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241853.jpg)
+![Additional Photo](images/457241853.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241854.jpg)
+![Additional Photo](images/457241854.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241855.jpg)
+![Additional Photo](images/457241855.jpg)

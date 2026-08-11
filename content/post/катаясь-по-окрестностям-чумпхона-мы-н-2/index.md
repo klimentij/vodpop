@@ -11,6 +11,6 @@ cover:
 
 <!--more--> рытыми ртами смотрели по сторонам и почти посадили аккумулятор фотоаппарата в ноль. Три фото прилагаются, остальное будет позже:)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/322224693-1.jpg)
+![Additional Photo](images/322224693-1.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/322224694-1.jpg)
+![Additional Photo](images/322224694-1.jpg)

@@ -9,6 +9,6 @@ cover:
 
 Заверните мне, пожалуйста, все
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240051.jpg)
+![Additional Photo](images/456240051.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240052.jpg)
+![Additional Photo](images/456240052.jpg)

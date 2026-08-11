@@ -22,11 +22,11 @@ cover:
 
 Читайте наши заметки о других видах общественного транспорта в Бангкоке:
 
-[Метро](https://vodpop.ru/metro-v-bangkoke/ "Метро в Бангкоке")
+[Метро](/post/metro-v-bangkoke/ "Метро в Бангкоке")
 
-[Автобусы](https://vodpop.ru/avtobusi-v-bangkoke/ "Автобусы в Бангкоке")
+[Автобусы](/post/avtobusi-v-bangkoke/ "Автобусы в Бангкоке")
 
-[Лодки](https://vodpop.ru/lodki-v-bangkoke/ "Лодки в Бангкоке (Khlong boats)")
+[Лодки](/post/lodki-v-bangkoke/ "Лодки в Бангкоке (Khlong boats)")
 
  
 

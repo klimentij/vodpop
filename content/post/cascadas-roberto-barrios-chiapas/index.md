@@ -11,8 +11,8 @@ cover:
 
 <!--more--> е рискнули: увидели ссадины в половину спины неудачно прокатившейся девушки. Веселье не обязательно должно быть травмоопасным ;)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456239988.jpg)
+![Additional Photo](images/456239988.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456239989.jpg)
+![Additional Photo](images/456239989.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456239990.jpg)
+![Additional Photo](images/456239990.jpg)

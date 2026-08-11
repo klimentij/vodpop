@@ -27,6 +27,6 @@ cover:
 
 Настроение ниже плинтуса и бесит, искренне бесит.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241761.jpg)
+![Additional Photo](images/457241761.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241762.jpg)
+![Additional Photo](images/457241762.jpg)

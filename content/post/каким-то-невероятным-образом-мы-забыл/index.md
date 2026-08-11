@@ -11,14 +11,14 @@ cover:
 
 <!--more--> ша на фото №3, но от всех остальных работ мы тоже пришли в полный восторг. Удивительно, он не просто рисует это, но затем и вырезает по дереву! Рассел показал фото своих работ: то, что вы видите на фото №1 заняло полгода, чтобы вырезать на стене Университета. А на последней фотографии тот самый бисер, на который русские купцы обменивали шкуры животных. Также он прислал нам файл с объяснением смысла, стоящей за каждой картиной: это не просто фигуры людей и животных, а это история, рассказанная на холсте.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/428516558.jpg)
+![Additional Photo](images/428516558.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/428516559.jpg)
+![Additional Photo](images/428516559.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/428516560.jpg)
+![Additional Photo](images/428516560.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/428516561.jpg)
+![Additional Photo](images/428516561.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/428516562.jpg)
+![Additional Photo](images/428516562.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/428516563.jpg)
+![Additional Photo](images/428516563.jpg)

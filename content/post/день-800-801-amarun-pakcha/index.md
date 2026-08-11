@@ -27,6 +27,6 @@ cover:
 
 Ночевали мы в гамаках, в хижине под крышей, но без стен. Самая холодная и магическая ночь в нашей жизни. Самый сильный ливень, что я когда-либо видела и слышала. Необыкновенная ночь.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240970.jpg)
+![Additional Photo](images/456240970.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240971.jpg)
+![Additional Photo](images/456240971.jpg)

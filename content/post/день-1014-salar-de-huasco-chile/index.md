@@ -15,10 +15,10 @@ cover:
 
 А еще викуньи, которые на фото не попали в силу своей быстрой реакции и высокой скорости, на которой они отбегали от нашей машины. Трусишки, что живут выше 4000 метров. И, конечно, пушистые альпаки. Сколько мы вот уже едем по Латине, а я все еще не могу с первого взгляда отличить альпаку от ламы, каждый раз присматриваясь к ушам и мордочке. Кажется, понимаю, почему у ИИ столько времени занимает распознавание отличий кошки от собаки.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241604.jpg)
+![Additional Photo](images/457241604.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241605.jpg)
+![Additional Photo](images/457241605.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241606.jpg)
+![Additional Photo](images/457241606.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241607.jpg)
+![Additional Photo](images/457241607.jpg)

@@ -13,6 +13,6 @@ cover:
 
 Все гениальное - просто!
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/417249151.jpg)
+![Additional Photo](images/417249151.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/417249152.jpg)
+![Additional Photo](images/417249152.jpg)

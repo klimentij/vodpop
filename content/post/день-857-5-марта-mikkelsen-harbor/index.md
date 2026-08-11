@@ -23,18 +23,18 @@ cover:
 
 Жалко и тех, и других. У команды работа такая, следить за нашей безопасностью и за тем, чтобы мы не слишком вмешивались в ход естественных событий пингвиньей жизни. А у пассажиров, конечно, желание сделать самый близкий и четкий снимок, ну и скрытое "потрогать бы этого лапочку".
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241358.jpg)
+![Additional Photo](images/456241358.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241359.jpg)
+![Additional Photo](images/456241359.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241360.jpg)
+![Additional Photo](images/456241360.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241361.jpg)
+![Additional Photo](images/456241361.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241362.jpg)
+![Additional Photo](images/456241362.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241363.jpg)
+![Additional Photo](images/456241363.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241364.jpg)
+![Additional Photo](images/456241364.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241365.jpg)
+![Additional Photo](images/456241365.jpg)

@@ -41,6 +41,6 @@ Elephant Island был не самым подходящим местом для 
 
 Однако, сам факт того, что команда отпустила Шеклтона, поверила в него и его возвращение — уже это говорит нам о том, что Эрнест Шеклтон был незаурядным человеком.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241508.jpg)
+![Additional Photo](images/456241508.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241509.jpg)
+![Additional Photo](images/456241509.jpg)

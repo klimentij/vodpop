@@ -15,10 +15,10 @@ cover:
 
 А еще у нас состоялось знакомство с голубым Ара, до этого мы видели только красных. Этого попугая зовут Лолита, и на вид ей не очень хорошо. Еще она сокрушительно кричит, так, что хочется отпрыгивать на пару метров и держаться подальше - мало ли что...
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240626.jpg)
+![Additional Photo](images/456240626.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240627.jpg)
+![Additional Photo](images/456240627.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240628.jpg)
+![Additional Photo](images/456240628.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240629.jpg)
+![Additional Photo](images/456240629.jpg)

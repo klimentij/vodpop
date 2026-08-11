@@ -27,6 +27,6 @@ cover:
 
 В конце концов, с собой на небеса, или куда там мы все попадем, можно взять только себя. Это, конечно, несколько обидно, но факт непреложный.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240828.jpg)
+![Additional Photo](images/456240828.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240829.jpg)
+![Additional Photo](images/456240829.jpg)

@@ -33,8 +33,8 @@ cover:
 
 На этом, пожалуй, завершу, ибо уже полночь и пора идти спать, чтобы вскоре проснуться и покормить нашу маленькую обжорку.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241898.jpg)
+![Additional Photo](images/457241898.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241899.jpg)
+![Additional Photo](images/457241899.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241900.jpg)
+![Additional Photo](images/457241900.jpg)

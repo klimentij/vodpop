@@ -11,6 +11,6 @@ cover:
 
 <!--more--> нь интересные музеи на территории, рассказывающие историю Владимиро-Суздальского княжества.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/356698216.jpg)
+![Additional Photo](images/356698216.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/356698217.jpg)
+![Additional Photo](images/356698217.jpg)

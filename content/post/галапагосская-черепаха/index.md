@@ -11,6 +11,6 @@ cover:
 
 <!--more--> . Степенная походка, долгожительство и немного строгий взгляд - вот такая вот большая черепаха.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240896.jpg)
+![Additional Photo](images/456240896.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240897.jpg)
+![Additional Photo](images/456240897.jpg)

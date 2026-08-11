@@ -11,12 +11,12 @@ cover:
 
 <!--more--> ентра, но был выходной, и лодки ходили только в область - мы поехали в область
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/311822156-1.jpg)
+![Additional Photo](images/311822156-1.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/311822157-1.jpg)
+![Additional Photo](images/311822157-1.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/311822158-1.jpg)
+![Additional Photo](images/311822158-1.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/311822159-1.jpg)
+![Additional Photo](images/311822159-1.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/311822160-1.jpg)
+![Additional Photo](images/311822160-1.jpg)

@@ -27,8 +27,8 @@ cover:
 
 Так что День Рождения Клима вышел просто «вау», и теперь я даже не знаю, чем такое перекрыть. Между собой мы шутим, что нам осталось только на Луну слетать, и, в общем-то, все гештальты будут закрыты. Это подразумевая тот факт, что рано или поздно мы проедем весь мир, что бы это не значило.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241379.jpg)
+![Additional Photo](images/456241379.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241380.jpg)
+![Additional Photo](images/456241380.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241381.jpg)
+![Additional Photo](images/456241381.jpg)

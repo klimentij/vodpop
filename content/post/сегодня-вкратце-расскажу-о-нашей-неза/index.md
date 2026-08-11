@@ -11,4 +11,4 @@ cover:
 
 <!--more-->
 
-http://vodpop.ru/palavan-nalichnost/
+/post/palavan-nalichnost/

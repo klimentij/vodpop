@@ -21,6 +21,6 @@ cover:
 
 Одна из версий (кроме той, что мама его редкостная сволочь), заключаетя в том, что мама не узнает запах своего детеныша. А это происходит потому, что двуногие прямоходящие дебилы-туристы пытаются котиков потискать. Не трогайте диких животных! Ни-ког-да!
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240874.jpg)
+![Additional Photo](images/456240874.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240875.jpg)
+![Additional Photo](images/456240875.jpg)

@@ -17,4 +17,4 @@ cover:
 
 Пусть он приносит радость кому-нибудь еще, а меня будут греть воспоминания о том, какой он на самом деле потрясающий мишка. ❤
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241043.jpg)
+![Additional Photo](images/456241043.jpg)

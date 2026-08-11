@@ -49,18 +49,18 @@ cover:
 
 Вот такой у нас вышел Quilotoa Loop, вместо трех дней два, еще и с приключением.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241030.jpg)
+![Additional Photo](images/456241030.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241031.jpg)
+![Additional Photo](images/456241031.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241032.jpg)
+![Additional Photo](images/456241032.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241033.jpg)
+![Additional Photo](images/456241033.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241034.jpg)
+![Additional Photo](images/456241034.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241035.jpg)
+![Additional Photo](images/456241035.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241036.jpg)
+![Additional Photo](images/456241036.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241037.jpg)
+![Additional Photo](images/456241037.jpg)

@@ -27,6 +27,6 @@ cover:
 
 Наш день прошел очень сумбурно, и мы дали себе обещание проспаться и забыться, без будильников, без планов, без ограничений. Кажется, Клим тогда поспал 14 часов к ряду, и оставшиеся дни спал по 10-12 часов. Не зря говорят, что сон - лучшее лекарство.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240908.jpg)
+![Additional Photo](images/456240908.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240909.jpg)
+![Additional Photo](images/456240909.jpg)

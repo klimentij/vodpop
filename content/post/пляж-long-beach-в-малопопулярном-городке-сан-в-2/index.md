@@ -11,4 +11,4 @@ cover:
 
 <!--more--> вух рыбаков и курицу.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/314029303-1.jpg)
+![Additional Photo](images/314029303-1.jpg)

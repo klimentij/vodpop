@@ -9,4 +9,4 @@ cover:
 
 Ммм..
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456239735.jpg)
+![Additional Photo](images/456239735.jpg)

@@ -27,4 +27,4 @@ cover:
 
 Очень крутой день! И Климу понравилось, а мне это важно, потому что потом в уговорах именно на это и опираюсь 😄
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241100.jpg)
+![Additional Photo](images/456241100.jpg)

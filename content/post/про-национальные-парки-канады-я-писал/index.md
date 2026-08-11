@@ -15,6 +15,6 @@ cover:
 
 P.S. мы в путешествии уже 180 дней. Удивительные цифры, потому как это не ощущается совершенно.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/434924058.jpg)
+![Additional Photo](images/434924058.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/434924059.jpg)
+![Additional Photo](images/434924059.jpg)

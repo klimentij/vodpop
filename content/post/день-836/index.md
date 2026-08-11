@@ -35,12 +35,12 @@ cover:
 
 Незабываемый день вождения, вот уж точно.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241157.jpg)
+![Additional Photo](images/456241157.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241158.jpg)
+![Additional Photo](images/456241158.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241159.jpg)
+![Additional Photo](images/456241159.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241160.jpg)
+![Additional Photo](images/456241160.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241161.jpg)
+![Additional Photo](images/456241161.jpg)

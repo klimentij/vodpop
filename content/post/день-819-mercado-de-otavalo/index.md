@@ -23,6 +23,6 @@ cover:
 
 Мы зашли с улицы, где продавались ловцы снов. Это, конечно, невероятно ярко. Представьте себе 50 палаток, от пола до потолка, на внутренних и внешних стенах увешанные разноцветными ловцами снов. Красота!
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241040.jpg)
+![Additional Photo](images/456241040.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241041.jpg)
+![Additional Photo](images/456241041.jpg)

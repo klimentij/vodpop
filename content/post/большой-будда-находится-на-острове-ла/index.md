@@ -11,4 +11,4 @@ cover:
 
 <!--more-->
 
-http://vodpop.ru/bolshoy-budda-v-gonkonge/
+/post/bolshoy-budda-v-gonkonge/

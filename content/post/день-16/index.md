@@ -13,8 +13,8 @@ cover:
 
 Мы прошли по очень красивой тропе вокруг озера под пение птиц, увидели несколько белок, прогулялись по песчаному пляжу, а вечером заехали в городок Bar Harbor, где зашли в очень аутентичную американскую забегаловку и заказали суп из лобстера и моллюсков. Надеюсь, фото расскажут больше, чем я, так описывать красоту природы - дело неблагодарное.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/411766942.jpg)
+![Additional Photo](images/411766942.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/411766943.jpg)
+![Additional Photo](images/411766943.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/411766944.jpg)
+![Additional Photo](images/411766944.jpg)

@@ -21,14 +21,14 @@ cover:
 
 Я планирую написать статью о ведении беременности в поездке, если у вас есть какие-то вопросы/сомнения, пишите в комменты или в личку, я их постараюсь покрыть.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241822.jpg)
+![Additional Photo](images/457241822.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241823.jpg)
+![Additional Photo](images/457241823.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241824.jpg)
+![Additional Photo](images/457241824.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241825.jpg)
+![Additional Photo](images/457241825.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241826.jpg)
+![Additional Photo](images/457241826.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241827.jpg)
+![Additional Photo](images/457241827.jpg)

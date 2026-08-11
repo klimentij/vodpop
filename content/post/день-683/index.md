@@ -25,18 +25,18 @@ cover:
 
 Хотя бы 5 минут.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240635.jpg)
+![Additional Photo](images/456240635.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240637.jpg)
+![Additional Photo](images/456240637.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240636.jpg)
+![Additional Photo](images/456240636.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240631.jpg)
+![Additional Photo](images/456240631.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240630.jpg)
+![Additional Photo](images/456240630.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240634.jpg)
+![Additional Photo](images/456240634.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240638.jpg)
+![Additional Photo](images/456240638.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240632.jpg)
+![Additional Photo](images/456240632.jpg)

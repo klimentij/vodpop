@@ -37,10 +37,10 @@ cover:
 
 Будем думать, потому что в Эквадоре есть красивые места, куда можно забраться, но там просто неприлично высоко...
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240685.jpg)
+![Additional Photo](images/456240685.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240686.jpg)
+![Additional Photo](images/456240686.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240687.jpg)
+![Additional Photo](images/456240687.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240688.jpg)
+![Additional Photo](images/456240688.jpg)

@@ -9,6 +9,6 @@ cover:
 
 Животный мир на пляже Сан-Диего, Калифорния
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456239200.jpg)
+![Additional Photo](images/456239200.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456239201.jpg)
+![Additional Photo](images/456239201.jpg)

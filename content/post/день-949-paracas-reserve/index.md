@@ -23,6 +23,6 @@ cover:
 
 😘
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241544.jpg)
+![Additional Photo](images/456241544.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241545.jpg)
+![Additional Photo](images/456241545.jpg)

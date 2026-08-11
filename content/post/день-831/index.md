@@ -15,4 +15,4 @@ cover:
 
 Я так не играю (
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241131.jpg)
+![Additional Photo](images/456241131.jpg)

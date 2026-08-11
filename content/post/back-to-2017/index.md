@@ -15,6 +15,6 @@ cover:
 
 Вселенная, у меня к тебе запрос! Пусти нас обратно за руль, ну пожалуйста.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241863.jpg)
+![Additional Photo](images/457241863.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241864.jpg)
+![Additional Photo](images/457241864.jpg)

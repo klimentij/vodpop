@@ -29,16 +29,16 @@ cover:
 
 А еще мы начитались про угон скутеров в Барселоне, поэтому с утра мы были рады обнаружить его там, где оставили.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240941.jpg)
+![Additional Photo](images/456240941.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240942.jpg)
+![Additional Photo](images/456240942.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240943.jpg)
+![Additional Photo](images/456240943.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240944.jpg)
+![Additional Photo](images/456240944.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240945.jpg)
+![Additional Photo](images/456240945.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240946.jpg)
+![Additional Photo](images/456240946.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240947.jpg)
+![Additional Photo](images/456240947.jpg)

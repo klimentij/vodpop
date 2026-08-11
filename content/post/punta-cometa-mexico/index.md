@@ -9,6 +9,6 @@ cover:
 
 Небольшой хайк с прекрасными видами. Спасибо Крошке Еноту за рекомендацию
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456239921.jpg)
+![Additional Photo](images/456239921.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456239922.jpg)
+![Additional Photo](images/456239922.jpg)

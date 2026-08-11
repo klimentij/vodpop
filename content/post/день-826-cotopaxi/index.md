@@ -35,18 +35,18 @@ cover:
 
 После такого дня хотелось рухнуть в кровать, но нет: нам надо было успеть съездить до Isla de la Plata в кратчайший срок, и потому еще два часа Клим рулил по горам, пока мы не увидели мотель. Я была well done еще на выезде из парка: кто протрясся 6 часов по гравийке в хардкорном режиме, тот меня поймет. Ну а Клим - терпеливая умничка, если кто еще не знает 😍
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241136.jpg)
+![Additional Photo](images/456241136.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241137.jpg)
+![Additional Photo](images/456241137.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241138.jpg)
+![Additional Photo](images/456241138.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241139.jpg)
+![Additional Photo](images/456241139.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241140.jpg)
+![Additional Photo](images/456241140.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241141.jpg)
+![Additional Photo](images/456241141.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241142.jpg)
+![Additional Photo](images/456241142.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241143.jpg)
+![Additional Photo](images/456241143.jpg)

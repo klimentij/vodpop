@@ -23,4 +23,4 @@ cover:
 
 Андрюша, спасибо тебе и всей твоей семье за то, что вы сделали для нас. Наши двери всегда открыты для вас, где бы мы не находились.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240864.jpg)
+![Additional Photo](images/456240864.jpg)

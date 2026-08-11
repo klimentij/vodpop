@@ -39,12 +39,12 @@ cover:
 
 И хоть у нас здесь еще целый месяц в резерве, я могу точно сказать, что когда и если мы сюда захотим вернуться, то я буду настаивать на том, чтобы делать это без машины. Летать, ехать автобусами, арендовать машинку на месте для изучения окрестностей - ОК. Но еще раз из Картахены до Эквадора - увольте, нет.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240759.jpg)
+![Additional Photo](images/456240759.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240760.jpg)
+![Additional Photo](images/456240760.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240761.jpg)
+![Additional Photo](images/456240761.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240762.jpg)
+![Additional Photo](images/456240762.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240763.jpg)
+![Additional Photo](images/456240763.jpg)

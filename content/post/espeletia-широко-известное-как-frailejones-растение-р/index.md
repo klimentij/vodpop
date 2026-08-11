@@ -19,6 +19,6 @@ Espeletia, широко известное как "frailejones" - растени
 
 А для меня растение еще и примечательно тем, что о нем почти нет информации на русском, что редкость: даже статья в Википедии без перевода.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240640.jpg)
+![Additional Photo](images/456240640.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240641.jpg)
+![Additional Photo](images/456240641.jpg)

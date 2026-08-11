@@ -29,18 +29,18 @@ Huaraz - Carhuaz - Chacas - Chancos Termales - Huaraz
 
 Ну и более подходящей страны для оффроуда мы просто не встречали: не нужно искать спец.участки, просто съезжай с асфальта в любом направлении, и будет тебе счастье. И дыры в колесах, и убитые Сайлент-блоки (об этом далее). И счастье.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241414.jpg)
+![Additional Photo](images/456241414.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241415.jpg)
+![Additional Photo](images/456241415.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241416.jpg)
+![Additional Photo](images/456241416.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241417.jpg)
+![Additional Photo](images/456241417.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241418.jpg)
+![Additional Photo](images/456241418.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241419.jpg)
+![Additional Photo](images/456241419.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241420.jpg)
+![Additional Photo](images/456241420.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241421.jpg)
+![Additional Photo](images/456241421.jpg)

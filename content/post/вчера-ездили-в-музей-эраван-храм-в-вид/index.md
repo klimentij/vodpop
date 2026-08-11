@@ -11,8 +11,8 @@ cover:
 
 <!--more--> лучить полные впечатления
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/312291161.jpg)
+![Additional Photo](images/312291161.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/312291162.jpg)
+![Additional Photo](images/312291162.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/312291163.jpg)
+![Additional Photo](images/312291163.jpg)

@@ -11,4 +11,4 @@ cover:
 
 <!--more--> их здесь...
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/312958442-1.jpg)
+![Additional Photo](images/312958442-1.jpg)

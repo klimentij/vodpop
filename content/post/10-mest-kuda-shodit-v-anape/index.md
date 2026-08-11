@@ -113,7 +113,7 @@ cover:
 
 Или найдите самые дешевые авиабилеты из Москвы в Анапу на [Скайсканере](https://www.skyscanner.ru/routes/mosc/aaq/moscow-to-anapa.html).
 
-Вы готовы потратить немного времени, чтобы узнать, как купить самые дешевые авиабилеты в Анапу? Тогда рекомендуем прочитать нашу статью с [пошаговой инструкцией для покупки авиабилетов.](https://vodpop.ru/kak-kupit-samyie-deshevyie-aviabiletyi/)
+Вы готовы потратить немного времени, чтобы узнать, как купить самые дешевые авиабилеты в Анапу? Тогда рекомендуем прочитать нашу статью с [пошаговой инструкцией для покупки авиабилетов.](/post/kak-kupit-samyie-deshevyie-aviabiletyi/)
 
 <script src="//www.travelpayouts.com/calendar_widget/iframe.js?marker=25257.&amp;origin=MOW&amp;destination=AAQ&amp;currency=rub&amp;searchUrl=hydra.aviasales.ru&amp;one_way=false&amp;only_direct=false&amp;locale=ru&amp;period=year&amp;range=7%2C14" async></script>
 

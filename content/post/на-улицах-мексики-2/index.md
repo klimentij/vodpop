@@ -15,16 +15,16 @@ cover:
 
 Зарисовка 3. Если есть время, бродите по улицам. Бесцельно, заглядывая в каждую витрину, смотря в глазах прохожим на улице. Пытайтесь угадать, что они делают тут, в такой час дня. Даже в такие дни, как сегодня. Солнце печет нещадно. Чувствую, как под футболкой все становится мокрым. Гадкое ощущение, но я хочу гулять по городу. И тут жарко. Понимаю, что надо купить воду, заходим в сетевой магазинчик, где продают все самое необходимое. Тут есть кондиционер. Сначала беру теплую воду - надо беречь горло. Потом вспоминаю, как мне жарко, возвращаю бутылку на полку, иду к холодильнику. Беру большую и холодную пластиковую бутылку. Приятное чувство прохлады в руках. Касса. Выгоняем себя обратно на улицу усилием воли. Существует ли зависимость от кондиционеров? В ту минуту я бы сказала "да".
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456239691.jpg)
+![Additional Photo](images/456239691.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456239692.jpg)
+![Additional Photo](images/456239692.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456239693.jpg)
+![Additional Photo](images/456239693.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456239694.jpg)
+![Additional Photo](images/456239694.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456239695.jpg)
+![Additional Photo](images/456239695.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456239696.jpg)
+![Additional Photo](images/456239696.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456239697.jpg)
+![Additional Photo](images/456239697.jpg)

@@ -18,9 +18,9 @@ cover:
 
 С другими достопримечательностями Чианг Мая вы можете ознакомиться тут:
 
-[Достопримечательности Чианг Мая. Часть первая](https://vodpop.ru/dostoprimechatelnosti-chiang-may)
+[Достопримечательности Чианг Мая. Часть первая](/post/dostoprimechatelnosti-chiang-may/)
 
-[Достопримечательности Чианг Мая. Часть вторая](https://vodpop.ru/dostoprimechatelnosti-chiang-may-chast-vtoraya/ "Достопримечательности Чианг Мая. Часть вторая")
+[Достопримечательности Чианг Мая. Часть вторая](/post/dostoprimechatelnosti-chiang-may-chast-vtoraya/ "Достопримечательности Чианг Мая. Часть вторая")
 
 8\. День слона в Чианг Мае. Лагерь слонов Maesa Elephant Camp
 

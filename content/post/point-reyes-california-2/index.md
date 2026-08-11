@@ -9,6 +9,6 @@ cover:
 
 Момент, когда завидуешь коровам: они пасутся с таким прекрасным видом!
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456239167.jpg)
+![Additional Photo](images/456239167.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456239168.jpg)
+![Additional Photo](images/456239168.jpg)

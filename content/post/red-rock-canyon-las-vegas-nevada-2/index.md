@@ -9,6 +9,6 @@ cover:
 
 Если казино и бары не для тебя, то Лас-Вегас предлагает множество пешеходных троп вокруг. Развлечения на любой вкус!
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456239542.jpg)
+![Additional Photo](images/456239542.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456239543.jpg)
+![Additional Photo](images/456239543.jpg)

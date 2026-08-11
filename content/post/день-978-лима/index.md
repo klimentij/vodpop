@@ -17,10 +17,10 @@ cover:
 
 Настроение такое хорошее, что я готова запаковывать консервы с надписью "счастье" и рассылать всем желающим. Ня!
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241570.jpg)
+![Additional Photo](images/456241570.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241571.jpg)
+![Additional Photo](images/456241571.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241572.jpg)
+![Additional Photo](images/456241572.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241573.jpg)
+![Additional Photo](images/456241573.jpg)

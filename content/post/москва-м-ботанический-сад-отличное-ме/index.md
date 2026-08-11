@@ -9,6 +9,6 @@ cover:
 
 Москва, м. Ботанический сад: отличное место для уединенного проведения выходного дня среди экзотических деревьев и экспериментальной советской архитектуры.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/346401294.jpg)
+![Additional Photo](images/346401294.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/346401293.jpg)
+![Additional Photo](images/346401293.jpg)

@@ -49,18 +49,18 @@ cover:
 
 П.С. я постараюсь не затягивать с продолжением, и не делать таких безумных пауз между постами. Но вытягивать из себя тексты тоже не хочется, так что они появятся сразу, как только я буду готова.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241577.jpg)
+![Additional Photo](images/457241577.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241578.jpg)
+![Additional Photo](images/457241578.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241579.jpg)
+![Additional Photo](images/457241579.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241580.jpg)
+![Additional Photo](images/457241580.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241581.jpg)
+![Additional Photo](images/457241581.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241582.jpg)
+![Additional Photo](images/457241582.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241583.jpg)
+![Additional Photo](images/457241583.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241584.jpg)
+![Additional Photo](images/457241584.jpg)

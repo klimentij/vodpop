@@ -11,6 +11,6 @@ cover:
 
 <!--more--> енные по макушкам гор, то вы можете дорисовать картину 😊
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240511.jpg)
+![Additional Photo](images/456240511.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240512.jpg)
+![Additional Photo](images/456240512.jpg)

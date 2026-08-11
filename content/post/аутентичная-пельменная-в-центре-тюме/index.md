@@ -9,6 +9,6 @@ cover:
 
 Аутентичная пельменная в центре Тюмени - то, что нужно после двухчасового концерта органной музыки. Среди посетителей - молодые люди с пятыми айфонами и пропитые дядечки лет под 50. #Тюмень
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/359867684.jpg)
+![Additional Photo](images/359867684.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/359867685.jpg)
+![Additional Photo](images/359867685.jpg)

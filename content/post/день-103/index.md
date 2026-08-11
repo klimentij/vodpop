@@ -9,10 +9,10 @@ cover:
 
 Road to Prince Rupert
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/424526774.jpg)
+![Additional Photo](images/424526774.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/424526775.jpg)
+![Additional Photo](images/424526775.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/424526776.jpg)
+![Additional Photo](images/424526776.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/424526777.jpg)
+![Additional Photo](images/424526777.jpg)

@@ -11,6 +11,6 @@ cover:
 
 <!--more--> ласти, дожди и бури. По сравнению с ними мы ощущаешь себя пылинкой в вечности
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456239608.jpg)
+![Additional Photo](images/456239608.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456239609.jpg)
+![Additional Photo](images/456239609.jpg)

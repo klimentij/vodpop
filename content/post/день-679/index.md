@@ -11,6 +11,6 @@ cover:
 
 <!--more--> ух и вкусный кофе. Мммрррк!
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240600.jpg)
+![Additional Photo](images/456240600.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240601.jpg)
+![Additional Photo](images/456240601.jpg)

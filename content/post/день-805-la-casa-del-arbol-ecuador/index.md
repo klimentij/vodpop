@@ -19,10 +19,10 @@ cover:
 
 Еще один пунктик в копилку про Baños!
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240989.jpg)
+![Additional Photo](images/456240989.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240985.jpg)
+![Additional Photo](images/456240985.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240986.jpg)
+![Additional Photo](images/456240986.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240987.jpg)
+![Additional Photo](images/456240987.jpg)

@@ -19,6 +19,6 @@ Valle de Cocora, Parque Nacional Los Nevados, Colombia
 
 Мы смогли сделать несколько фотографий без толпы, но вот пройтись по долине без вышеупомянутой толпы было близко к невозможному. Что жаль, потому что место очень красивое.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240791.jpg)
+![Additional Photo](images/456240791.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240792.jpg)
+![Additional Photo](images/456240792.jpg)

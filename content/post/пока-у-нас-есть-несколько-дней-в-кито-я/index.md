@@ -29,8 +29,8 @@ Flashback. День 779
 
 Нам понравилось, и хоть повторять бы не стали, каждому вновь прибывшему в Эквадор мы советуем сюда сходить.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240859.jpg)
+![Additional Photo](images/456240859.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240860.jpg)
+![Additional Photo](images/456240860.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240861.jpg)
+![Additional Photo](images/456240861.jpg)

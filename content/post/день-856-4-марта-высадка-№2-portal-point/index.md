@@ -13,14 +13,14 @@ cover:
 
 И даже фото, как я катаюсь на попе с горки...Как всегда, фотограф отказался передать мне камеру и попозировать, что весьма обидно.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241338.jpg)
+![Additional Photo](images/456241338.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241339.jpg)
+![Additional Photo](images/456241339.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241340.jpg)
+![Additional Photo](images/456241340.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241341.jpg)
+![Additional Photo](images/456241341.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241342.jpg)
+![Additional Photo](images/456241342.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241343.jpg)
+![Additional Photo](images/456241343.jpg)

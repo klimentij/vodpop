@@ -33,16 +33,16 @@ cover:
 
 Ведь Эквадор - это ❤ с первого взгляда.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241149.jpg)
+![Additional Photo](images/456241149.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241150.jpg)
+![Additional Photo](images/456241150.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241151.jpg)
+![Additional Photo](images/456241151.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241152.jpg)
+![Additional Photo](images/456241152.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241153.jpg)
+![Additional Photo](images/456241153.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241154.jpg)
+![Additional Photo](images/456241154.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241155.jpg)
+![Additional Photo](images/456241155.jpg)

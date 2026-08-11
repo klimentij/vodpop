@@ -15,12 +15,12 @@ cover:
 
 П.С. пока мы не встретили ни одного подтверждения тому, что американцы "тупые и агрессивные", как любят показывать по российскому ТВ. Они эгоцентричны, шумны и активны и в большинстве своем хорошие люди. Прочь предрассудки!
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/410729819.jpg)
+![Additional Photo](images/410729819.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/410729820.jpg)
+![Additional Photo](images/410729820.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/410729821.jpg)
+![Additional Photo](images/410729821.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/410729823.jpg)
+![Additional Photo](images/410729823.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/410729824.jpg)
+![Additional Photo](images/410729824.jpg)

@@ -7,8 +7,8 @@ cover:
   image: "images/317913983-1.jpg"
 ---
 
-Рюкзак, палатка и спальник - вещи первой необходимости в путешествии. Мы подобрали самые лучшие по соотношению цена\\качество товары в этих категориях: http://vodpop.ru/shop/
+Рюкзак, палатка и спальник - вещи первой необходимости в путешествии. Мы подобрали самые лучшие по соотношению цена\\качество товары в этих категориях: /post/shop/
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/317913984-1.jpg)
+![Additional Photo](images/317913984-1.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/317913985-1.jpg)
+![Additional Photo](images/317913985-1.jpg)

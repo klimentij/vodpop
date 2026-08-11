@@ -25,18 +25,18 @@ cover:
 
 Прекрасный, но такой несправедливый мир.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241397.jpg)
+![Additional Photo](images/456241397.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241398.jpg)
+![Additional Photo](images/456241398.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241399.jpg)
+![Additional Photo](images/456241399.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241400.jpg)
+![Additional Photo](images/456241400.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241401.jpg)
+![Additional Photo](images/456241401.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241402.jpg)
+![Additional Photo](images/456241402.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241403.jpg)
+![Additional Photo](images/456241403.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241404.jpg)
+![Additional Photo](images/456241404.jpg)

@@ -11,6 +11,6 @@ cover:
 
 <!--more--> ись первыми построить Панамский канал, но безуспешно. Или в честь колумбийского генерала...В общем, либо у страны нет своих героев, либо мы чего-то не понимаем. Хотя, не нам говорить: у нас в стране что не улица, то Маркса :)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240567.jpg)
+![Additional Photo](images/456240567.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240568.jpg)
+![Additional Photo](images/456240568.jpg)
