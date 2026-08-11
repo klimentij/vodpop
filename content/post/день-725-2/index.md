@@ -57,4 +57,4 @@ cover:
 
 Теперь и вы знаете, как разнообразить ваш отдых в Латинской Америке 😋
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240768.jpg)
+![Additional Photo](images/456240768.jpg)

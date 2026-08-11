@@ -13,10 +13,10 @@ cover:
 
 Надо отметить, что наши прогулки по кладбищам почти всегда откладываются у меня в голове: не то из-за необычности обстановки, не то из-за красоты архитектуры некоторых захоронений, а, может, из-за неповторимой тишины, которую очень сложно "услышать" где-то еще. А еще в такие моменты невольно задумываешься о том, что твоя собственная жизнь имеет начало и конец, и какое значение "конец" приобретет именно для тебя, каждый решает сам для себя: будет ли это как жирная, финальная точка или как троеточие - приглашение на что-то большее.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240034.jpg)
+![Additional Photo](images/456240034.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240035.jpg)
+![Additional Photo](images/456240035.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240036.jpg)
+![Additional Photo](images/456240036.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240037.jpg)
+![Additional Photo](images/456240037.jpg)

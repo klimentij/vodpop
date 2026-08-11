@@ -37,6 +37,6 @@ El Pailón del diablo - гигантский 80-метровый водопад,
 
 Великолепный день!
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240980.jpg)
+![Additional Photo](images/456240980.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240981.jpg)
+![Additional Photo](images/456240981.jpg)

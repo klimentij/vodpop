@@ -9,8 +9,8 @@ cover:
 
 Рай для 4x4
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241557.jpg)
+![Additional Photo](images/456241557.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241558.jpg)
+![Additional Photo](images/456241558.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241559.jpg)
+![Additional Photo](images/456241559.jpg)

@@ -57,6 +57,6 @@ cover:
 
 Так что да простят меня все, кто думает, что мы невероятные искатели приключений, но мы пока посидим еще месяца 4 минимум на одном месте, и хорошенько подумаем, что мы хотим и что мы реально можем в текущих условиях.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241902.jpg)
+![Additional Photo](images/457241902.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241903.jpg)
+![Additional Photo](images/457241903.jpg)

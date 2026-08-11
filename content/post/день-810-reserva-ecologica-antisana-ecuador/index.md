@@ -15,18 +15,18 @@ cover:
 
 Уезжая, сразу хотелось вернуться. Это относится и к парку, и к Эквадору. Такое же чувство у нас было в Никарагуа - совсем не хотелось уезжать. Но мы обязательно, непременно сюда еще приедем.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241000.jpg)
+![Additional Photo](images/456241000.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241001.jpg)
+![Additional Photo](images/456241001.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241002.jpg)
+![Additional Photo](images/456241002.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241003.jpg)
+![Additional Photo](images/456241003.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241004.jpg)
+![Additional Photo](images/456241004.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241005.jpg)
+![Additional Photo](images/456241005.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241006.jpg)
+![Additional Photo](images/456241006.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241007.jpg)
+![Additional Photo](images/456241007.jpg)

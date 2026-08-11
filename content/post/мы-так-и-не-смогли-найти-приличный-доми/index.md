@@ -11,8 +11,8 @@ cover:
 
 <!--more--> й. Заранее нашли кондоминиум http://chalongapartment.com/ , позвонили хозяйке, которая идеально говорит по-английски, и заселились в тот же день. Цена вопроса 13500 бат/месяц+вода и электричество. За эти деньги в нашем распоряжении новенькая комната, с кухней, ванной комнатой, супербыстрым интернетом и бассейном на крыше. И это в высокий сезон!
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/316460503.jpg)
+![Additional Photo](images/316460503.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/316460504.jpg)
+![Additional Photo](images/316460504.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/316460505.jpg)
+![Additional Photo](images/316460505.jpg)

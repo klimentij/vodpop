@@ -13,6 +13,6 @@ cover:
 
 Восторг!
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/412842178.jpg)
+![Additional Photo](images/412842178.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/412840219.jpg)
+![Additional Photo](images/412840219.jpg)

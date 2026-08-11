@@ -35,18 +35,18 @@ cover:
 
 Кстати, если будете по ней гулять, то на углу есть крутой магазинчик, где делают свежие фруктовые салаты с сыром и сгущенкой: это колумбийское новшество сначала вызывало у нас культурный шок, а потом нам так понравилось! Теперь везде заказываем😁
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240736.jpg)
+![Additional Photo](images/456240736.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240737.jpg)
+![Additional Photo](images/456240737.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240738.jpg)
+![Additional Photo](images/456240738.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240739.jpg)
+![Additional Photo](images/456240739.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240740.jpg)
+![Additional Photo](images/456240740.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240741.jpg)
+![Additional Photo](images/456240741.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240742.jpg)
+![Additional Photo](images/456240742.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240743.jpg)
+![Additional Photo](images/456240743.jpg)

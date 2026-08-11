@@ -9,14 +9,14 @@ cover:
 
 Обещанные фотографии нашей гостиницы. Название переводится как "дом бабушки"
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240610.jpg)
+![Additional Photo](images/456240610.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240611.jpg)
+![Additional Photo](images/456240611.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240612.jpg)
+![Additional Photo](images/456240612.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240613.jpg)
+![Additional Photo](images/456240613.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240614.jpg)
+![Additional Photo](images/456240614.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240615.jpg)
+![Additional Photo](images/456240615.jpg)

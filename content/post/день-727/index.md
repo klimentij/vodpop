@@ -21,4 +21,4 @@ cover:
 
 На фото обед из другой кафешки, уже за "целых" 7000 песо. Но надо признать, что almuerzos выглядят примерно одинаково по всей стране.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240766.jpg)
+![Additional Photo](images/456240766.jpg)

@@ -1,4 +1,4 @@
-baseURL: "https://vodpop.ru/"
+baseURL: "https://vodpop.pages.dev/"
 title: "VODPOP"
 paginate: 10
 theme: [PaperMod]

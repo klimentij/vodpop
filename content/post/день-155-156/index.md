@@ -11,12 +11,12 @@ cover:
 
 <!--more--> ров. Конечно, во второй раз эмоций чуточку меньше, но глобально эти парки все равно не уступают Аляске. Они более популярные, и, пожалуй, это их главный минус.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/432504859.jpg)
+![Additional Photo](images/432504859.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/432504860.jpg)
+![Additional Photo](images/432504860.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/432504861.jpg)
+![Additional Photo](images/432504861.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/432504862.jpg)
+![Additional Photo](images/432504862.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/432504863.jpg)
+![Additional Photo](images/432504863.jpg)

@@ -19,12 +19,12 @@ cover:
 
 Всего 4 дня в хорошем климате и мы поняли, что Колумбия лихо обогнала Никарагуа в нашем личном зачете. Первый раз у нас такое, что первое впечатление о стране - отвратительное, а потом все просто прекрасно.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240617.jpg)
+![Additional Photo](images/456240617.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240618.jpg)
+![Additional Photo](images/456240618.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240619.jpg)
+![Additional Photo](images/456240619.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240620.jpg)
+![Additional Photo](images/456240620.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240621.jpg)
+![Additional Photo](images/456240621.jpg)

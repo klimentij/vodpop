@@ -21,18 +21,18 @@ cover:
 
 Ну и да, не по городам мы, совсем не по ним. Нам бы лесок, речку, гору, а не две полосы пробок в центре города, шум и гам.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240922.jpg)
+![Additional Photo](images/456240922.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240916.jpg)
+![Additional Photo](images/456240916.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240915.jpg)
+![Additional Photo](images/456240915.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240914.jpg)
+![Additional Photo](images/456240914.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240917.jpg)
+![Additional Photo](images/456240917.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240918.jpg)
+![Additional Photo](images/456240918.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240919.jpg)
+![Additional Photo](images/456240919.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240920.jpg)
+![Additional Photo](images/456240920.jpg)

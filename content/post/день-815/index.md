@@ -13,4 +13,4 @@ cover:
 
 Мы на Галапагосах!
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240850.jpg)
+![Additional Photo](images/456240850.jpg)

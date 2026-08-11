@@ -35,6 +35,6 @@ cover:
 
 Как сказала моя сестра "королевский подарок для принцесс", и если принцессой я себя не чувствую никогда (не в моем характере), то смело могу сказать, что чувствую себя очень любимой и очень счастливой! Это был потрясающий день рождения. 😍
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241891.jpg)
+![Additional Photo](images/457241891.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241892.jpg)
+![Additional Photo](images/457241892.jpg)

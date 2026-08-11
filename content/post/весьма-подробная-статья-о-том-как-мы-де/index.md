@@ -9,4 +9,4 @@ cover:
 
 Весьма подробная статья о том, как мы делали визаран в Мьянму на мотоцикле. Кому интересны исчерпывающие подробности нашей поездки туда-обратно на 750 км в сочетании с фотографиями с национального пар
 
-<!--more--> ка Sri Phang Nga - добро пожаловать в блог http://vodpop.ru/samostoyatelnyiy-vizaran-iz-phuketa-v-myanmu
+<!--more--> ка Sri Phang Nga - добро пожаловать в блог /post/samostoyatelnyiy-vizaran-iz-phuketa-v-myanmu/

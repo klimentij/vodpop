@@ -11,4 +11,4 @@ cover:
 
 <!--more-->
 
-http://vodpop.ru/nashe-pervoe-znakomstvo-s-myanmoy-pochemu-oni-raskrashivayut-litsa/
+/post/nashe-pervoe-znakomstvo-s-myanmoy-pochemu-oni-raskrashivayut-litsa/

@@ -9,6 +9,6 @@ cover:
 
 Ня
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456239906.jpg)
+![Additional Photo](images/456239906.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456239907.jpg)
+![Additional Photo](images/456239907.jpg)

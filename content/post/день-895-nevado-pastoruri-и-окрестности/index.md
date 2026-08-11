@@ -27,18 +27,18 @@ Nevado Pastoruri - один из самых известных ледников 
 
 Юльчик решила уехать на следующий день утром в Лиму, а мы планировали остаться еще несколько дней в той области, но сильная горняшка и наступающая Semana Santa резко поменяли наши планы.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241432.jpg)
+![Additional Photo](images/456241432.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241433.jpg)
+![Additional Photo](images/456241433.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241434.jpg)
+![Additional Photo](images/456241434.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241435.jpg)
+![Additional Photo](images/456241435.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241436.jpg)
+![Additional Photo](images/456241436.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241437.jpg)
+![Additional Photo](images/456241437.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241438.jpg)
+![Additional Photo](images/456241438.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241439.jpg)
+![Additional Photo](images/456241439.jpg)

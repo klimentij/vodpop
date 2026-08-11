@@ -15,8 +15,8 @@ cover:
 
 Копилка воспоминаний пополняется!
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241561.jpg)
+![Additional Photo](images/456241561.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241562.jpg)
+![Additional Photo](images/456241562.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241563.jpg)
+![Additional Photo](images/456241563.jpg)

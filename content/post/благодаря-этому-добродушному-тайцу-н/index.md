@@ -11,8 +11,8 @@ cover:
 
 <!--more--> мерки очков \[id1356995|Владимира\]. Кстати, он оставил свой телефон (см. фото): если кто захочет познакомиться - пишите ему sms, он будет рад :)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/324032767.jpg)
+![Additional Photo](images/324032767.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/324032768.jpg)
+![Additional Photo](images/324032768.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/324032769.jpg)
+![Additional Photo](images/324032769.jpg)

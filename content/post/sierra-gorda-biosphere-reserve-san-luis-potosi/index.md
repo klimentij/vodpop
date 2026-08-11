@@ -9,4 +9,4 @@ cover:
 
 Когда дорога - произведение искусства
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456239804.jpg)
+![Additional Photo](images/456239804.jpg)

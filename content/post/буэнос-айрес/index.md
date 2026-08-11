@@ -17,8 +17,8 @@ cover:
 
 Ашот – просто супер-умничка, добрый и невероятно умный парень, который занимается Data Science, и проделывает просто гигантское количество работы и исследований в этой области. "Человек-Заметочка", как мы ласково прозвали Ашота, к слову, хочет поработать в крупной компании, так что если кто-то ищет крутого специалиста, то мы искренне рекомендуем и даже можем выслать резюме.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241829.jpg)
+![Additional Photo](images/457241829.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241830.jpg)
+![Additional Photo](images/457241830.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241831.jpg)
+![Additional Photo](images/457241831.jpg)

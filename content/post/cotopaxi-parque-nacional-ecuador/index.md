@@ -11,8 +11,8 @@ cover:
 
 <!--more--> закоулкам наших воспоминаний и восторженно шептать "вот это да, какую же красоту мы с тобой увидели!".
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241145.jpg)
+![Additional Photo](images/456241145.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241146.jpg)
+![Additional Photo](images/456241146.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241147.jpg)
+![Additional Photo](images/456241147.jpg)

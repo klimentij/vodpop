@@ -7,4 +7,4 @@ cover:
   image: "images/345818405.jpg"
 ---
 
-Краткий сказ о том, как мы искали водопады в сухой сезон, а попали на похороны в Таиланде http://vodpop.ru/dostoprimechatelnosti-chumphona/
+Краткий сказ о том, как мы искали водопады в сухой сезон, а попали на похороны в Таиланде /post/dostoprimechatelnosti-chumphona/

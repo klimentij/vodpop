@@ -7,6 +7,6 @@ cover:
   image: "images/311453459-1.jpg"
 ---
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/311490894-1.jpg)
+![Additional Photo](images/311490894-1.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/311453460-5.jpg)
+![Additional Photo](images/311453460-5.jpg)

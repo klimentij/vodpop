@@ -13,6 +13,6 @@ cover:
 
 Приезжайте в гости - будем рады!)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/326599210.jpg)
+![Additional Photo](images/326599210.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/326599211.jpg)
+![Additional Photo](images/326599211.jpg)

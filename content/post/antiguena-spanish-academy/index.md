@@ -11,10 +11,10 @@ cover:
 
 <!--more--> ем не было - других студентов лично я замечала только во время перерыва.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240258.jpg)
+![Additional Photo](images/456240258.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240259.jpg)
+![Additional Photo](images/456240259.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240260.jpg)
+![Additional Photo](images/456240260.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240261.jpg)
+![Additional Photo](images/456240261.jpg)

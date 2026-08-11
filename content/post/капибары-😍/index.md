@@ -9,6 +9,6 @@ cover:
 
 Establecimiento Las Marias, Provincia de Corrientes, Argentina
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241769.jpg)
+![Additional Photo](images/457241769.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241770.jpg)
+![Additional Photo](images/457241770.jpg)

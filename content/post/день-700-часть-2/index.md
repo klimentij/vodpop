@@ -21,8 +21,8 @@ cover:
 
 Оверлендеры, живущие постоянно в своих машинах, могут на нас смотреть как на избалованных детей, но мы-то знаем, что себя не обманешь, и если уж есть возможность делать так, как комфортнее, мы так и делаем.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240723.jpg)
+![Additional Photo](images/456240723.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240724.jpg)
+![Additional Photo](images/456240724.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240725.jpg)
+![Additional Photo](images/456240725.jpg)

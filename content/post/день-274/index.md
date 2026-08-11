@@ -11,6 +11,6 @@ Rocky Mountain National Park с первых минут вошел в списо
 
 <!--more--> есчисленное количество пеших троп для изучения. Мы провели в парке весь день, сходили на две тропы и проехались по всем доступным зимой дорогам и дорожкам. Потрясающе!
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456239366.jpg)
+![Additional Photo](images/456239366.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456239367.jpg)
+![Additional Photo](images/456239367.jpg)

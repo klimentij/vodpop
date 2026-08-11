@@ -9,6 +9,6 @@ cover:
 
 Словно в сказке
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456239596.jpg)
+![Additional Photo](images/456239596.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456239597.jpg)
+![Additional Photo](images/456239597.jpg)

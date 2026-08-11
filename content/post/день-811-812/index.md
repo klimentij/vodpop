@@ -33,18 +33,18 @@ cover:
 
 П.С. фоточки в таком качестве, потому что камеру мы оставили в машине. Без нее легче по горам прыгать аки горные козочки
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241021.jpg)
+![Additional Photo](images/456241021.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241022.jpg)
+![Additional Photo](images/456241022.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241023.jpg)
+![Additional Photo](images/456241023.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241024.jpg)
+![Additional Photo](images/456241024.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241025.jpg)
+![Additional Photo](images/456241025.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241026.jpg)
+![Additional Photo](images/456241026.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241027.jpg)
+![Additional Photo](images/456241027.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241028.jpg)
+![Additional Photo](images/456241028.jpg)

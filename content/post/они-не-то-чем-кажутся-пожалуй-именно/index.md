@@ -9,4 +9,4 @@ cover:
 
 Стоит ли добавить, что привычных нам бананов на этих фото нет? 😁
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240730.jpg)
+![Additional Photo](images/456240730.jpg)

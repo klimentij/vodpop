@@ -9,6 +9,6 @@ cover:
 
 Если у нас когда-нибудь появится дом без колес, за его наполнением я поеду в Чиапас: столько милых душе вещиц я еще нигде не видела
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240048.jpg)
+![Additional Photo](images/456240048.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240049.jpg)
+![Additional Photo](images/456240049.jpg)

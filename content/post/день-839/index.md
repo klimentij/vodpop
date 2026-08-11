@@ -17,20 +17,20 @@ Kuélap - это город-крепость цивилизации Чачапо
 
 Все здания имеют цилиндрическую форму, и по мнению ученых здесь проживало около 3000 человек. На наш вопрос, почему город был заброшен, последовал весьма знакомый для Латинской Америки ответ. Пришедшие на территорию империи инков конкистадоры активно переманивали всех в христианство, несогласных убивали/объявляли их порождением дьявола. Добавьте к этому европейские болезни, что привезли с собой испанские завоеватели, и отсутствие иммунитета к ним у местных. К слову, последняя причина привела почти к полному исчезновению индейцев в отдельных странах. Об этом я уже писала, но сам факт безграничной человеческой жестокости и глупости - поразителен. И, к сожалению, история нас ничему не учит. Когда-то я спросила учительницу в школе, для чего мы так подробно изучаем прошлые войны, и ее ответ был «чтобы избежать их в будущем». Однако, проходят годы, столетия, а человек словно слепой или лишенный памяти ребенок, не осознающий свои действия, что приносят боль.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241167.jpg)
+![Additional Photo](images/456241167.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241168.jpg)
+![Additional Photo](images/456241168.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241169.jpg)
+![Additional Photo](images/456241169.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241170.jpg)
+![Additional Photo](images/456241170.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241171.jpg)
+![Additional Photo](images/456241171.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241172.jpg)
+![Additional Photo](images/456241172.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241173.jpg)
+![Additional Photo](images/456241173.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241174.jpg)
+![Additional Photo](images/456241174.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241175.jpg)
+![Additional Photo](images/456241175.jpg)

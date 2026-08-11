@@ -21,6 +21,6 @@ cover:
 
 Очень-очень хотим обратно наш 4Runner, иметь возможность сесть и поехать куда угодно, а не подстраиваться под расписание автобусов-маршруток-такси, жить там, где хочется, а не там, куда можно добраться общественным транспортом. Пятница, приди!
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240569.jpg)
+![Additional Photo](images/456240569.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240570.jpg)
+![Additional Photo](images/456240570.jpg)

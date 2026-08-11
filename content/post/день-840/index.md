@@ -31,10 +31,10 @@ cover:
 
 Но отдавать себе отчет, понимать, как конкретно твои действия могут повлиять на что-то более глобальное, не искать сиюмитную выгоду, а идти в будущее с долей стратегии - это в наших силах.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241188.jpg)
+![Additional Photo](images/456241188.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241189.jpg)
+![Additional Photo](images/456241189.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241190.jpg)
+![Additional Photo](images/456241190.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241191.jpg)
+![Additional Photo](images/456241191.jpg)

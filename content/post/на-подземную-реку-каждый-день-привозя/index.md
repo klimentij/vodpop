@@ -11,10 +11,10 @@ cover:
 
 <!--more--> авильный способ добраться до Сабанга - мотоцикл! 160 км чистого драйва по горной дороге через джунгли.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/313241978.jpg)
+![Additional Photo](images/313241978.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/313241979.jpg)
+![Additional Photo](images/313241979.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/313241980.jpg)
+![Additional Photo](images/313241980.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/313241981.jpg)
+![Additional Photo](images/313241981.jpg)

@@ -63,18 +63,18 @@ cover:
 
 Это можно только почувствовать душой, пережить, вдохнуть, выплакать, но нельзя найти материальную выгоду. Взамен вы всего лишь почувствуете себя самым счастливым человеком на Земле.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241299.jpg)
+![Additional Photo](images/456241299.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241300.jpg)
+![Additional Photo](images/456241300.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241301.jpg)
+![Additional Photo](images/456241301.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241302.jpg)
+![Additional Photo](images/456241302.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241303.jpg)
+![Additional Photo](images/456241303.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241304.jpg)
+![Additional Photo](images/456241304.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241305.jpg)
+![Additional Photo](images/456241305.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241306.jpg)
+![Additional Photo](images/456241306.jpg)

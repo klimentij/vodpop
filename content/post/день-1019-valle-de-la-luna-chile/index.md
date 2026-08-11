@@ -37,18 +37,18 @@ cover:
 
 Но мы не в отпуске, и потому наши реакции скорее похожи на постоянную примерку того или иного места с подтекстом "а смогли бы мы здесь пожить пару месяцев?". И вот окрестности San Pedro de Atacama – это то место, где я бы смогла провести максимум неделю, а потом бы скачала бы фильмы BBC, и с завистью смотрела бы на зеленый цвет в кадре.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241627.jpg)
+![Additional Photo](images/457241627.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241628.jpg)
+![Additional Photo](images/457241628.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241629.jpg)
+![Additional Photo](images/457241629.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241630.jpg)
+![Additional Photo](images/457241630.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241631.jpg)
+![Additional Photo](images/457241631.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241632.jpg)
+![Additional Photo](images/457241632.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241633.jpg)
+![Additional Photo](images/457241633.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241634.jpg)
+![Additional Photo](images/457241634.jpg)

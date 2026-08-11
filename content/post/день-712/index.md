@@ -25,18 +25,18 @@ cover:
 
 Каждое из увиденных нами граффити рассказывает какую-то историю, проблему, олицетворяет надежду и веру на что-то лучшее. Не каляки-маляки на заборе, а настоящие произведения пусть и уличного, но искусства.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240747.jpg)
+![Additional Photo](images/456240747.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240748.jpg)
+![Additional Photo](images/456240748.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240749.jpg)
+![Additional Photo](images/456240749.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240750.jpg)
+![Additional Photo](images/456240750.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240751.jpg)
+![Additional Photo](images/456240751.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240752.jpg)
+![Additional Photo](images/456240752.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240753.jpg)
+![Additional Photo](images/456240753.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240754.jpg)
+![Additional Photo](images/456240754.jpg)

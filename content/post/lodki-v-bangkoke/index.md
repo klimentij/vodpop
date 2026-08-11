@@ -18,17 +18,17 @@ cover:
 
 Читайте наши заметки о других видах общественного транспорта в Бангкоке:
 
-[Такси, мото-такси и тук-туки](https://vodpop.ru/taxi-v-bangkoke/ "Такси в Бангкоке")
+[Такси, мото-такси и тук-туки](/post/taxi-v-bangkoke/ "Такси в Бангкоке")
 
-[Метро](https://vodpop.ru/metro-v-bangkoke/ "Метро в Бангкоке")
+[Метро](/post/metro-v-bangkoke/ "Метро в Бангкоке")
 
-[Автобусы](https://vodpop.ru/avtobusi-v-bangkoke/ "Автобусы в Бангкоке")
+[Автобусы](/post/avtobusi-v-bangkoke/ "Автобусы в Бангкоке")
 
  
 
 Работать лодки в Бангкоке начинают аж с 5.30 утра и до 20.30 (до 19 по выходным дням). Цена от 10 до 20 бат, а зависимости от расстояния (картинка кликабельна).
 
-[![Карта каналов Чао Прайя Бангкок](images/BTS_MRT_Chao_Phraya_Express_Khlong.png)](https://vodpop.ru/wp-content/uploads/2013/10/BTS_MRT_Chao_Phraya_Express_Khlong.png)
+[![Карта каналов Чао Прайя Бангкок](images/BTS_MRT_Chao_Phraya_Express_Khlong.png)](images/BTS_MRT_Chao_Phraya_Express_Khlong.png)
 
 Также существуют экспресс-лодки, которые отличаются количеством остановок и скоростью. Бывают 4х видов:
 

@@ -15,8 +15,8 @@ cover:
 
 Сложно даже поверить, что творец всему – Природа. Невероятные, безумные краски в сочетании с кристально чистым голубым небом и пожелтевшей травой. Просто ВАУ.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241658.jpg)
+![Additional Photo](images/457241658.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241659.jpg)
+![Additional Photo](images/457241659.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241660.jpg)
+![Additional Photo](images/457241660.jpg)

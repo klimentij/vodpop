@@ -9,6 +9,6 @@ cover:
 
 А вот и наши фотографии неуловимой птицы!
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240555.jpg)
+![Additional Photo](images/456240555.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240556.jpg)
+![Additional Photo](images/456240556.jpg)

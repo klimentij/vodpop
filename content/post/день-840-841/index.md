@@ -37,12 +37,12 @@ cover:
 
 Об этом весьма интересном и изматывающем опыте мы расскажем в следующих постах, а вместе с тем и о цели нашего пребывания на юге.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241208.jpg)
+![Additional Photo](images/456241208.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241209.jpg)
+![Additional Photo](images/456241209.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241210.jpg)
+![Additional Photo](images/456241210.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241211.jpg)
+![Additional Photo](images/456241211.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241212.jpg)
+![Additional Photo](images/456241212.jpg)

@@ -9,6 +9,6 @@ cover:
 
 Один из самых красивых городов Мексики.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456239813.jpg)
+![Additional Photo](images/456239813.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456239814.jpg)
+![Additional Photo](images/456239814.jpg)

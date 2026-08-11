@@ -21,8 +21,8 @@ cover:
 
 Клим, конечно, забрал свои слова обратно по поводу паники, причем без физического насилия с моей стороны, только морального 😆. Теперь, когда мы окончательно решили продлить наше пребывание в Перу, и вернуться как раз в эту пустыню, я подозреваю, что нас ждет много часов покатушек по дюнам. И я вот пока не знаю, стоит ли сажать на живот нашу машинку, или разориться и арендовать багги на денек-другой?
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241456.jpg)
+![Additional Photo](images/456241456.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241457.jpg)
+![Additional Photo](images/456241457.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241458.jpg)
+![Additional Photo](images/456241458.jpg)

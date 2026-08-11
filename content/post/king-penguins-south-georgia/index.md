@@ -13,8 +13,8 @@ cover:
 
 Насколько же избита фраза, что природа — лучший художник, настолько же она правдива. Сотни посещенных галерей за плечами в десятках стран, но ничего красивее того, что дарит нам Природа я не видела. Пожалуйста, пусть так и будет. И пусть у будущих поколений тоже будет шанс это увидеть. Пожалуйста.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241587.jpg)
+![Additional Photo](images/457241587.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241588.jpg)
+![Additional Photo](images/457241588.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241589.jpg)
+![Additional Photo](images/457241589.jpg)

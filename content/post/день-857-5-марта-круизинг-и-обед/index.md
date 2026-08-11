@@ -57,14 +57,14 @@ cover:
 
 Хотя, как нас успокоили, в Антарктике практически невозможно заболеть: вирусов нет. Только те, что мы с собой привезли. Это, кстати, слегка пугающая мысль, которая дошла до меня только после того, как нам объяснили, для чего висит столько обеззараживателей.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241345.jpg)
+![Additional Photo](images/456241345.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241346.jpg)
+![Additional Photo](images/456241346.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241347.jpg)
+![Additional Photo](images/456241347.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241348.jpg)
+![Additional Photo](images/456241348.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241349.jpg)
+![Additional Photo](images/456241349.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241350.jpg)
+![Additional Photo](images/456241350.jpg)

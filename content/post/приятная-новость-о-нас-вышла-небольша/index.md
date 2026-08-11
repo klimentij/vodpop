@@ -11,4 +11,4 @@ cover:
 
 P.S. Декабрьский выпуск
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/347126791.jpg)
+![Additional Photo](images/347126791.jpg)

@@ -13,6 +13,6 @@ cover:
 
 <!--more--> сколько сухого корма им нужно скормить, чтобы он перестать просить добавки и воровать всю неприколоченную к столу еду? 😅
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241706.jpg)
+![Additional Photo](images/457241706.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241707.jpg)
+![Additional Photo](images/457241707.jpg)

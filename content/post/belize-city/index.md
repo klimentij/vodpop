@@ -9,6 +9,6 @@ cover:
 
 Говорят, самый опасный город Центральной Америки. Мы этого, к счастью, не ощутили
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240147.jpg)
+![Additional Photo](images/456240147.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240148.jpg)
+![Additional Photo](images/456240148.jpg)

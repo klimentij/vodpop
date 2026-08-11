@@ -11,4 +11,4 @@ cover:
 
 <!--more-->
 
-http://vodpop.ru/ezhegodnaya-yarmarka-v-vat-chalong/
+/post/ezhegodnaya-yarmarka-v-vat-chalong/

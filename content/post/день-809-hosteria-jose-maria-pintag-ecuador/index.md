@@ -23,18 +23,18 @@ cover:
 
 С веранды открывался вид на лагуну. И никого и ничего. Кроме нас, и семьи, которая в 10 вечера ушла спать. Из связи только спутниковый телефон для экстренных случаев. Не первый раз задумалась, как это прекрасно - жить на природе, без шумов большого города и цивилизации рядом. Для себя такого сценария не вижу, по крайней мере не в ближайшие 30 лет, но от этого сама идея мне нравится не меньше.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240991.jpg)
+![Additional Photo](images/456240991.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240992.jpg)
+![Additional Photo](images/456240992.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240993.jpg)
+![Additional Photo](images/456240993.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240994.jpg)
+![Additional Photo](images/456240994.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240995.jpg)
+![Additional Photo](images/456240995.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240996.jpg)
+![Additional Photo](images/456240996.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240997.jpg)
+![Additional Photo](images/456240997.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240998.jpg)
+![Additional Photo](images/456240998.jpg)

@@ -21,8 +21,8 @@ cover:
 
 100% рекомендуем.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240973.jpg)
+![Additional Photo](images/456240973.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240974.jpg)
+![Additional Photo](images/456240974.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240975.jpg)
+![Additional Photo](images/456240975.jpg)

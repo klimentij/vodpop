@@ -59,10 +59,10 @@ cover:
 
 Эти люди, их истории, их улыбки, восторги - все это останется с нами как неотъемлемая и незыблимая часть поездки.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241231.jpg)
+![Additional Photo](images/456241231.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241232.jpg)
+![Additional Photo](images/456241232.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241233.jpg)
+![Additional Photo](images/456241233.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241234.jpg)
+![Additional Photo](images/456241234.jpg)

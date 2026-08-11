@@ -9,6 +9,6 @@ cover:
 
 Безмолвная предзакатная красота
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456239410.jpg)
+![Additional Photo](images/456239410.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456239411.jpg)
+![Additional Photo](images/456239411.jpg)

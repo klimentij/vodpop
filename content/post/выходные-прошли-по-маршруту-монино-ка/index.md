@@ -11,6 +11,6 @@ cover:
 
 <!--more--> Москвы. Много интерактива, программа только с экскурсоводом, рассчитанная на час. Зато после экскурсии можно походить вокруг и сфотографироваться с местной достопримечательностью- вышедшей из эксплуатации турбины. Ее размеры впечатляют- в диаметре целых 9 метров!
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/331794349.jpg)
+![Additional Photo](images/331794349.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/331794350.jpg)
+![Additional Photo](images/331794350.jpg)

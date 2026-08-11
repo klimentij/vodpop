@@ -11,6 +11,6 @@ cover:
 
 <!--more--> оизволят угоститься вашим сахарком. Зато посмотрите, какие у них шикарные хаеры!
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/352133529.jpg)
+![Additional Photo](images/352133529.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/352133530.jpg)
+![Additional Photo](images/352133530.jpg)

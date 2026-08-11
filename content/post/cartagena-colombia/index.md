@@ -9,6 +9,6 @@ cover:
 
 Ни разу не была в Испании, и, кажется, это похоже на нее. Кто бывал: мне только кажется или правда похоже?
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240594.jpg)
+![Additional Photo](images/456240594.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240595.jpg)
+![Additional Photo](images/456240595.jpg)

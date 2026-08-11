@@ -37,10 +37,10 @@ cover:
 
 Мне кажется, что 3,3$ за вход в парк – это весьма символическая плата за то, чтобы побыть в красивой обстановке, почитать книжку в тени и перекусить онигири и маття (прессованным рисом с начинкой и зеленым порошковым чаем).
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241815.jpg)
+![Additional Photo](images/457241815.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241816.jpg)
+![Additional Photo](images/457241816.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241817.jpg)
+![Additional Photo](images/457241817.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241818.jpg)
+![Additional Photo](images/457241818.jpg)

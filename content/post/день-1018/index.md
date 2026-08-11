@@ -23,14 +23,14 @@ cover:
 
 Пока даже будучи в гордом одиночестве в своей голове не все успеваю запомнить. А то, что не успела записать, считай, и не происходило. Если вы вдруг меня спросите, что было в Канаде, то я буду ровно так же отматывать блог вниз, чтобы найти там посты с 2016 года. И вспомнить, что же мы там такое делали, что выезжали под конец истечения виз.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241620.jpg)
+![Additional Photo](images/457241620.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241621.jpg)
+![Additional Photo](images/457241621.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241622.jpg)
+![Additional Photo](images/457241622.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241623.jpg)
+![Additional Photo](images/457241623.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241624.jpg)
+![Additional Photo](images/457241624.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241625.jpg)
+![Additional Photo](images/457241625.jpg)

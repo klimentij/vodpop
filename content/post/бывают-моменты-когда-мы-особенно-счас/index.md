@@ -11,6 +11,6 @@ cover:
 
 <!--more--> ю, уже нет пути назад. Путь обратно в бэкпекеры нам заказан, тут сомнений нет.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241009.jpg)
+![Additional Photo](images/456241009.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241010.jpg)
+![Additional Photo](images/456241010.jpg)

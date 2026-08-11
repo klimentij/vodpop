@@ -9,6 +9,6 @@ cover:
 
 Дорогие друзья! Поздравляем вас со Старым Новым Годом (хотя мы и считаем, что это ОЧЕНЬ странный праздник)! Не забывайте получать удовольствие от жизни!
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/319295921-1.jpg)
+![Additional Photo](images/319295921-1.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/319295922-1.jpg)
+![Additional Photo](images/319295922-1.jpg)

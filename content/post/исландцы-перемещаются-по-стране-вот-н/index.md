@@ -11,8 +11,8 @@ cover:
 
 <!--more--> 00 руб. за литр, некоторые местные докупают еще и малолитражку для перемещений по городу.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/352134656.jpg)
+![Additional Photo](images/352134656.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/352134657.jpg)
+![Additional Photo](images/352134657.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/352134658.jpg)
+![Additional Photo](images/352134658.jpg)

@@ -29,18 +29,18 @@ cover:
 
 В магазинчиках на входе можно купить все виды соли, что тут добывают, практически в любом формате, кроме привычного нам измельченного в мелкий песок вида. Мы соли потребляем очень мало, готовим всегда без нее, поэтому покупать мешок на 0,5 кг нам показалось неуместным. Зато купили 3 шоколадки с солью, и они оказались очень вкусные! После многочисленных проб настоящего шоколада (который из какао-бобов, не менее 80%), поняла, что с солью - один из любимых моих видов. И если раньше подобное сочетание казалось диким, то сейчас - самым вкусным.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241489.jpg)
+![Additional Photo](images/456241489.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241490.jpg)
+![Additional Photo](images/456241490.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241491.jpg)
+![Additional Photo](images/456241491.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241492.jpg)
+![Additional Photo](images/456241492.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241493.jpg)
+![Additional Photo](images/456241493.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241494.jpg)
+![Additional Photo](images/456241494.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241495.jpg)
+![Additional Photo](images/456241495.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241496.jpg)
+![Additional Photo](images/456241496.jpg)

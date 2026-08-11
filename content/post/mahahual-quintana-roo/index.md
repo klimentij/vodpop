@@ -11,6 +11,6 @@ cover:
 
 <!--more--> просили разрешения тут поспать: нам разрешили, но попросили не мусорить и не ходить в туалет(хехе). До утра нас больше никто не трогал.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240126.jpg)
+![Additional Photo](images/456240126.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240127.jpg)
+![Additional Photo](images/456240127.jpg)

@@ -9,18 +9,18 @@ cover:
 
 Пейзажы Норвегии. Слепил несколько панорамок из поездки. Посмотрите на фотографии. В реальности все несравнимо более прекрасно и неповторимо.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/311492599.jpg)
+![Additional Photo](images/311492599.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/311492600.jpg)
+![Additional Photo](images/311492600.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/311453456.jpg)
+![Additional Photo](images/311453456.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/311453490.jpg)
+![Additional Photo](images/311453490.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/311453464.jpg)
+![Additional Photo](images/311453464.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/311453460-1.jpg)
+![Additional Photo](images/311453460-1.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/311492601.jpg)
+![Additional Photo](images/311492601.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/311492602.jpg)
+![Additional Photo](images/311492602.jpg)

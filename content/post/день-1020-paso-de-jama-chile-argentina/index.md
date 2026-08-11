@@ -15,18 +15,18 @@ cover:
 
 И хоть северная часть что Чили, что Аргентины, до сих пор считаются не такими развитыми в плане туризма, как, например, Патагония, но ради таких видов я бы изменила свой маршрут, и постаралась бы увидеть такое своими глазами.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241638.jpg)
+![Additional Photo](images/457241638.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241639.jpg)
+![Additional Photo](images/457241639.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241640.jpg)
+![Additional Photo](images/457241640.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241641.jpg)
+![Additional Photo](images/457241641.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241642.jpg)
+![Additional Photo](images/457241642.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241643.jpg)
+![Additional Photo](images/457241643.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241644.jpg)
+![Additional Photo](images/457241644.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241645.jpg)
+![Additional Photo](images/457241645.jpg)

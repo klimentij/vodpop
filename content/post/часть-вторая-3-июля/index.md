@@ -29,6 +29,6 @@ cover:
 
 Я с некоторой грустью понимаю, что мне не удастся скрыться надолго из Телеги, ибо там рабочие чаты, и я не могу сказать, что я беру паузу на неопределенное время, увы. Так что один канал связи со мной все же останется.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241918.jpg)
+![Additional Photo](images/457241918.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241919.jpg)
+![Additional Photo](images/457241919.jpg)

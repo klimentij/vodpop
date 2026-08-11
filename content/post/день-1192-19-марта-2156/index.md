@@ -27,8 +27,8 @@ cover:
 
 А какие меры у вас в городе/стране?
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241834.jpg)
+![Additional Photo](images/457241834.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241835.jpg)
+![Additional Photo](images/457241835.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241836.jpg)
+![Additional Photo](images/457241836.jpg)

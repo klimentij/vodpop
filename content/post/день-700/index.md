@@ -19,8 +19,8 @@ Guatapé - одна из наиболее популярных достопри�
 
 Лагуна нам очень понравилась и просто до боли напомнила сразу и Россию, и США (местечко под названием "Тысяча озер", просто один в один!). В общем, поскучашки по такой природе)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240717.jpg)
+![Additional Photo](images/456240717.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240718.jpg)
+![Additional Photo](images/456240718.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240719.jpg)
+![Additional Photo](images/456240719.jpg)

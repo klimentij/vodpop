@@ -39,6 +39,6 @@ cover:
 
 Гибкость ума, товарищи, вот к чему приучает Латинская Америка. За то ее и любим 😍
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241045.jpg)
+![Additional Photo](images/456241045.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241046.jpg)
+![Additional Photo](images/456241046.jpg)

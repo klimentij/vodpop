@@ -35,6 +35,6 @@ cover:
 
 А как проходит карантин в вашем городе/стране? Есть такие же жесткие ограничения, и как вы с ними справляетесь (морально)?
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241866.jpg)
+![Additional Photo](images/457241866.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241867.jpg)
+![Additional Photo](images/457241867.jpg)

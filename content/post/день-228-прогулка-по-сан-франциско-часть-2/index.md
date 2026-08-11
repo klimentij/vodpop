@@ -11,6 +11,6 @@ cover:
 
 <!--more--> им солнцем.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456239155.jpg)
+![Additional Photo](images/456239155.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456239156.jpg)
+![Additional Photo](images/456239156.jpg)

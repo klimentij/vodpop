@@ -11,6 +11,6 @@ cover:
 
 <!--more--> оятное количество бананов. Впечатляющее зрелище
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/324118644-1.jpg)
+![Additional Photo](images/324118644-1.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/324118645-1.jpg)
+![Additional Photo](images/324118645-1.jpg)

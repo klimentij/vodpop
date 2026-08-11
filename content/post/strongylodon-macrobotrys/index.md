@@ -9,4 +9,4 @@ cover:
 
 Менее научное название цветка - Jade, "нефрит"
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240241.jpg)
+![Additional Photo](images/456240241.jpg)

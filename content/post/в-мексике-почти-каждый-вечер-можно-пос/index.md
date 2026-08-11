@@ -11,6 +11,6 @@ cover:
 
 <!--more--> межутках между композициями: не понятно, для чего они нужны, однако все оркестры во всех городах так делают.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456239822.jpg)
+![Additional Photo](images/456239822.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456239823.jpg)
+![Additional Photo](images/456239823.jpg)

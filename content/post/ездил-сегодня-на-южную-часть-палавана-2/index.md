@@ -15,12 +15,12 @@ cover:
 
 Поболтал по дороге с одним филиппинцем. Они с пятилетней дочкой держат магазинчик на выезде из Пуэрто Принцессы. Он говорит, что был в Сталинграде и думает, что русские называют водкой воду, которая течет из крана. Веселый парень.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/313161484-1.jpg)
+![Additional Photo](images/313161484-1.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/313161485-1.jpg)
+![Additional Photo](images/313161485-1.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/313162944-1.jpg)
+![Additional Photo](images/313162944-1.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/313161488-1.jpg)
+![Additional Photo](images/313161488-1.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/313161490-1.jpg)
+![Additional Photo](images/313161490-1.jpg)

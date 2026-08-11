@@ -25,6 +25,6 @@ cover:
 
 У меня на этом все О\_о
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241806.jpg)
+![Additional Photo](images/457241806.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241807.jpg)
+![Additional Photo](images/457241807.jpg)

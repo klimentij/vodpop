@@ -23,7 +23,7 @@ You can also find us in Vkontakte (Russian Facebook):
 
 [vk.com/vodpop](https://vk.com/vodpop) [vk.com/meetoyou](https://vk.com/meetoyou) [vk.com/klimentij511](https://vk.com/klimentij511)
 
-We also have the outstanding travel blog [vodpop.ru](https://vodpop.ru/) and it's [automatic translation](https://translate.google.ru/translate?hl=en&sl=ru&u=https://vodpop.ru/&prev=search).
+We also have the outstanding travel blog [vodpop.ru](/) and it's [automatic translation](https://translate.google.ru/translate?hl=en&sl=ru&u=https://vodpop.ru/&prev=search).
 
 ## Get in touch!
 

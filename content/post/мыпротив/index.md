@@ -7,4 +7,4 @@ cover:
   image: "images/457241850.jpg"
 ---
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241851.jpg)
+![Additional Photo](images/457241851.jpg)

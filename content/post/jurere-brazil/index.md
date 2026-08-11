@@ -9,8 +9,8 @@ cover:
 
 Пляж, на котором мы провели первую неделю на острове. Потрясающе!
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241785.jpg)
+![Additional Photo](images/457241785.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241786.jpg)
+![Additional Photo](images/457241786.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241787.jpg)
+![Additional Photo](images/457241787.jpg)

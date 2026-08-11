@@ -47,20 +47,20 @@ cover:
 
 Даже Аляска, которая в наших сердцах занимает ооочень много места, весьма похожа на Патагонию, а там и до Алтая недалеко (в последнем мы пока не были). И пойми теперь, понравится ли нам там еще раз, если поедем. Думаю, что все-таки да, потому что это любимый тип природы: северный, холодный, дождливый, суровый и прекрасный.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241772.jpg)
+![Additional Photo](images/457241772.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241773.jpg)
+![Additional Photo](images/457241773.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241774.jpg)
+![Additional Photo](images/457241774.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241775.jpg)
+![Additional Photo](images/457241775.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241776.jpg)
+![Additional Photo](images/457241776.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241777.jpg)
+![Additional Photo](images/457241777.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241778.jpg)
+![Additional Photo](images/457241778.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241779.jpg)
+![Additional Photo](images/457241779.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241780.jpg)
+![Additional Photo](images/457241780.jpg)

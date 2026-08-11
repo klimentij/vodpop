@@ -33,18 +33,18 @@ cover:
 
 Клим сначала несколько скептично отнесся к тому, что мы одними устрицами наедимся, но оказалось, что 18 штук – это очень даже много еды. Особенно те, что с сыром, оказались очень сытными. В итоге мы оба остались в восторге, довольные и рассказом, и вкусом, и общим впечатлением и атмосферой: сидеть и наслаждаться красивым видом, вкусной едой в хорошей компании – разве не счастье?
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241793.jpg)
+![Additional Photo](images/457241793.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241794.jpg)
+![Additional Photo](images/457241794.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241795.jpg)
+![Additional Photo](images/457241795.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241796.jpg)
+![Additional Photo](images/457241796.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241797.jpg)
+![Additional Photo](images/457241797.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241798.jpg)
+![Additional Photo](images/457241798.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241799.jpg)
+![Additional Photo](images/457241799.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241800.jpg)
+![Additional Photo](images/457241800.jpg)

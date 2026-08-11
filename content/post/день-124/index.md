@@ -13,6 +13,6 @@ cover:
 
 Мы не прошли весь трейл, потому что уже договорились на ночевку в небольшом городке Palmer, недалеко от Anchorage (который, кстати, вовсе не столица штата Аляска, хоть и является самым крупным городом).
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/427511684.jpg)
+![Additional Photo](images/427511684.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/427511685.jpg)
+![Additional Photo](images/427511685.jpg)

@@ -11,8 +11,8 @@ cover:
 
 <!--more--> зкие. Выхватывают у посетителей еду из рук.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/312292569.jpg)
+![Additional Photo](images/312292569.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/312292570.jpg)
+![Additional Photo](images/312292570.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/312292571.jpg)
+![Additional Photo](images/312292571.jpg)

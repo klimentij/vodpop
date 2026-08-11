@@ -13,6 +13,6 @@ cover:
 
 <!--more--> и правда очень соленая 😅
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241647.jpg)
+![Additional Photo](images/457241647.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241648.jpg)
+![Additional Photo](images/457241648.jpg)

@@ -9,6 +9,6 @@ cover:
 
 Фотограф - \[id1623910|Klimenti Bulygin\] MUAH - \[id15592|Alexandra Bulygina\]
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456239670.jpg)
+![Additional Photo](images/456239670.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456239671.jpg)
+![Additional Photo](images/456239671.jpg)

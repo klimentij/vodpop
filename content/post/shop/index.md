@@ -13,7 +13,7 @@ date: "2013-12-25"
 
  
 
-[![](images/1005458527.jpg)](https://vodpop.ru/neubivaemyiy-ryukzak/ "Неубиваемый рюкзак")
+[![](images/1005458527.jpg)](/post/neubivaemyiy-ryukzak/ "Неубиваемый рюкзак")
 
 \[/four\_fifth\]
 
@@ -27,13 +27,13 @@ date: "2013-12-25"
 
 \[two\_third\_last\]
 
-### Вещь №1. [Неубиваемый рюкзак](https://vodpop.ru/neubivaemyiy-ryukzak/ "Неубиваемый рюкзак")[](https://vodpop.ru/legkaja-palatka/ "Легкая палатка")
+### Вещь №1. [Неубиваемый рюкзак](/post/neubivaemyiy-ryukzak/ "Неубиваемый рюкзак")[](/post/legkaja-palatka/ "Легкая палатка")
 
 Верный друг заядлого путешественника. Идеален для автостопа, 1-2 дневных треккинговых маршрутов, велопоходов и катания на лыжах. Множество мелких и больших карманов, дождевой чехол, сеточки, вентилируемая спинка.
 
 **\[php\]**
 
-**require\_once 'simplehtmldom\_1\_5/simple\_html\_dom.php'; $html = file\_get\_html('http://www.ozon.ru/context/detail/id/15867386/'); //сюда вставить ID товара $str = $html->find('span.mSaleBlock', 0)->innertext . ' '; echo preg\_replace("/\\D/","",$str); \[/php\]**c    [Подробнее](https://vodpop.ru/neubivaemyiy-ryukzak/ "Неубиваемый рюкзак")
+**require\_once 'simplehtmldom\_1\_5/simple\_html\_dom.php'; $html = file\_get\_html('http://www.ozon.ru/context/detail/id/15867386/'); //сюда вставить ID товара $str = $html->find('span.mSaleBlock', 0)->innertext . ' '; echo preg\_replace("/\\D/","",$str); \[/php\]**c    [Подробнее](/post/neubivaemyiy-ryukzak/ "Неубиваемый рюкзак")
 
 \[/two\_third\_last\]
 
@@ -45,7 +45,7 @@ date: "2013-12-25"
 
  
 
-[![](images/1007030966.jpg)](https://vodpop.ru/uyutnyiy-spalnik/ "Уютный спальник")
+[![](images/1007030966.jpg)](/post/uyutnyiy-spalnik/ "Уютный спальник")
 
 \[/four\_fifth\]
 
@@ -59,13 +59,13 @@ date: "2013-12-25"
 
 \[two\_third\_last\]
 
-### Вещь №2. [Уютный спальник](https://vodpop.ru/uyutnyiy-spalnik/ "Уютный спальник")[](https://vodpop.ru/legkaja-palatka/ "Легкая палатка")
+### Вещь №2. [Уютный спальник](/post/uyutnyiy-spalnik/ "Уютный спальник")[](/post/legkaja-palatka/ "Легкая палатка")
 
 Сон на природе — неотъемлемая часть жизни настоящего путешественника. В этом уютном спальнике вы не замерзнете весной, летом и осенью, даже если будете спать на голой земле (хотя мы бы порекомендовали подстилать [пенку](http://www.ozon.ru/context/detail/id/17911965/?partner=vodpop)).
 
 **\[php\]**
 
-**require\_once 'simplehtmldom\_1\_5/simple\_html\_dom.php'; $html = file\_get\_html('http://www.ozon.ru/context/detail/id/21014239/'); //сюда вставить ID товара $str = $html->find('span.mSaleBlock', 0)->innertext . ' '; echo preg\_replace("/\\D/","",$str); \[/php\]**c    [Подробнее](https://vodpop.ru/uyutnyiy-spalnik/ "Уютный спальник")
+**require\_once 'simplehtmldom\_1\_5/simple\_html\_dom.php'; $html = file\_get\_html('http://www.ozon.ru/context/detail/id/21014239/'); //сюда вставить ID товара $str = $html->find('span.mSaleBlock', 0)->innertext . ' '; echo preg\_replace("/\\D/","",$str); \[/php\]**c    [Подробнее](/post/uyutnyiy-spalnik/ "Уютный спальник")
 
 \[/two\_third\_last\] \[one\_third\]
 
@@ -73,7 +73,7 @@ date: "2013-12-25"
 
  
 
-[![](images/1006002358.jpg)](https://vodpop.ru/superpalatka/ "Суперпалатка")
+[![](images/1006002358.jpg)](/post/superpalatka/ "Суперпалатка")
 
 \[/four\_fifth\]
 
@@ -87,13 +87,13 @@ date: "2013-12-25"
 
 \[two\_third\_last\]
 
-### Вещь №3. [Суперпалатка](https://vodpop.ru/superpalatka/ "Суперпалатка")
+### Вещь №3. [Суперпалатка](/post/superpalatka/ "Суперпалатка")
 
 Эта легкая двухместная суперпалатка позволит вам почувствовать себя по-настоящему свободными и независимыми. Вы можете жить в ней хоть круглый год: швы проклеены очень качественно и не пропускают влагу.
 
 **\[php\]**
 
-**require\_once 'simplehtmldom\_1\_5/simple\_html\_dom.php'; $html = file\_get\_html('http://www.ozon.ru/context/detail/id/20958787/'); //сюда вставить ID товара $str = $html->find('span.mSaleBlock', 0)->innertext . ' '; echo preg\_replace("/\\D/","",$str); \[/php\]**c    [Подробнее](https://vodpop.ru/superpalatka/ "Суперпалатка")
+**require\_once 'simplehtmldom\_1\_5/simple\_html\_dom.php'; $html = file\_get\_html('http://www.ozon.ru/context/detail/id/20958787/'); //сюда вставить ID товара $str = $html->find('span.mSaleBlock', 0)->innertext . ' '; echo preg\_replace("/\\D/","",$str); \[/php\]**c    [Подробнее](/post/superpalatka/ "Суперпалатка")
 
 \[/two\_third\_last\]
 

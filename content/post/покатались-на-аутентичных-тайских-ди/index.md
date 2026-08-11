@@ -11,8 +11,8 @@ cover:
 
 <!--more--> оне нас не пустили в последний за тот день поезд, хотя еще было полно места на полу и в тамбурах. Пришлось идти автостопить.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/324860036.jpg)
+![Additional Photo](images/324860036.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/324860037.jpg)
+![Additional Photo](images/324860037.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/324860038.jpg)
+![Additional Photo](images/324860038.jpg)

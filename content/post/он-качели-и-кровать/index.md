@@ -9,6 +9,6 @@ cover:
 
 Хорошо на нем лежать, Он в саду или в лесу Покачает на весу" Аноним
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240337.jpg)
+![Additional Photo](images/456240337.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240338.jpg)
+![Additional Photo](images/456240338.jpg)

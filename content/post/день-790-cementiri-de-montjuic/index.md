@@ -15,18 +15,18 @@ cover:
 
 Потрясающее место для фотосессий, шикарный вид на город с верхних площадок кладбища.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240925.jpg)
+![Additional Photo](images/456240925.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240926.jpg)
+![Additional Photo](images/456240926.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240927.jpg)
+![Additional Photo](images/456240927.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240928.jpg)
+![Additional Photo](images/456240928.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240929.jpg)
+![Additional Photo](images/456240929.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240930.jpg)
+![Additional Photo](images/456240930.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240931.jpg)
+![Additional Photo](images/456240931.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240932.jpg)
+![Additional Photo](images/456240932.jpg)

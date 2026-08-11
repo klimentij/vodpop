@@ -31,16 +31,16 @@ cover:
 
 На сегодняшний день Itaipu Dam – один из крупнейших работодателей в регионе, которому, к слову, в скором времени предстоит решить еще одну занимательную задачку: замену турбин (у которых срок использования примерно 50 лет). Ручки чешутся посмотреть на этот процесс, как именно они будут сносить контрольный пункт и разбирать по частям ГЭС, не нарушая работу остальных работающих систем.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241724.jpg)
+![Additional Photo](images/457241724.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241725.jpg)
+![Additional Photo](images/457241725.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241726.jpg)
+![Additional Photo](images/457241726.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241727.jpg)
+![Additional Photo](images/457241727.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241728.jpg)
+![Additional Photo](images/457241728.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241729.jpg)
+![Additional Photo](images/457241729.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/457241730.jpg)
+![Additional Photo](images/457241730.jpg)

@@ -11,6 +11,6 @@ cover:
 
 <!--more--> е понравился, но после вчерашнего дня я оценила по достоинству его вкусовые качества. Однако Климентий непоколебим и все еще считает, дуриан пахнет как вонючие носки
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/322141306-1.jpg)
+![Additional Photo](images/322141306-1.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/322141307-1.jpg)
+![Additional Photo](images/322141307-1.jpg)

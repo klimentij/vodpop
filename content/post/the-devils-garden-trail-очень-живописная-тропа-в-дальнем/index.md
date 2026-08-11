@@ -13,18 +13,18 @@ The Devil's Garden Trail - очень живописная тропа в дал�
 
 Тропа относится к одной из самых сложных, и первую половину маршрута мы не совсем понимали, почему. Ответом стала вторая часть, где огромные округлые и скользкие камни составляли основу нашего маршрута: местами приходилось скидывать палки вперед, а потом уже, цепляясь руками за микроскопические выбоины на камне, спускаться вниз. На другие же, напротив, приходилось взбираться, подтягиваясь на руках. Таких мест было не так уж много, но после их преодоления возникло чувство, что мы хорошо позанимались спортом, и не осталось ни одной мышцы, которая бы не поработала. С арками у меня как с кактусами: первые две было интересно, но в конце тропы особого интереса не вызывали. Зато преодоление камней, виды на каньоны по соседству, да и просто прогулка на свежем воздухе отлично поддерживают хорошее настроение и физическую форму.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456239426.jpg)
+![Additional Photo](images/456239426.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456239427.jpg)
+![Additional Photo](images/456239427.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456239428.jpg)
+![Additional Photo](images/456239428.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456239429.jpg)
+![Additional Photo](images/456239429.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456239430.jpg)
+![Additional Photo](images/456239430.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456239431.jpg)
+![Additional Photo](images/456239431.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456239432.jpg)
+![Additional Photo](images/456239432.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456239433.jpg)
+![Additional Photo](images/456239433.jpg)

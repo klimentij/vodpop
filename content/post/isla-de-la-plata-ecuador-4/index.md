@@ -9,14 +9,14 @@ cover:
 
 Несостоявшийся полет голубоногой олуши
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241109.jpg)
+![Additional Photo](images/456241109.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241110.jpg)
+![Additional Photo](images/456241110.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241111.jpg)
+![Additional Photo](images/456241111.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241112.jpg)
+![Additional Photo](images/456241112.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241113.jpg)
+![Additional Photo](images/456241113.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241114.jpg)
+![Additional Photo](images/456241114.jpg)

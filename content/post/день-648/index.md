@@ -13,18 +13,18 @@ cover:
 
 А завтра мы едем на побережье Тихого океана, откуда стартует наш финальный марш-бросок по Центральной Америке. Я до сих пор не верю, что через 2,5 недели мы будем в Колумбии.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240520.jpg)
+![Additional Photo](images/456240520.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240521.jpg)
+![Additional Photo](images/456240521.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240522.jpg)
+![Additional Photo](images/456240522.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240523.jpg)
+![Additional Photo](images/456240523.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240524.jpg)
+![Additional Photo](images/456240524.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240525.jpg)
+![Additional Photo](images/456240525.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240526.jpg)
+![Additional Photo](images/456240526.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240527.jpg)
+![Additional Photo](images/456240527.jpg)

@@ -7,4 +7,4 @@ cover:
   image: "images/322993491-1.jpg"
 ---
 
-Обзорная статья про наш кондо уютный кондо на Пхукете. Всем рекомендуем! http://vodpop.ru/kondominium-na-phukete/
+Обзорная статья про наш кондо уютный кондо на Пхукете. Всем рекомендуем! /post/kondominium-na-phukete/

@@ -11,6 +11,6 @@ Ghirardelli Chocolate Company - одна из старейших шоколад�
 
 <!--more--> х магазинах в Сан-Франциско, а также на полках почти любого супермаркета. Наши любимые вкусы - темный шоколад с манго и молочный с карамелью. Ням!
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456239152.jpg)
+![Additional Photo](images/456239152.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456239153.jpg)
+![Additional Photo](images/456239153.jpg)

@@ -9,6 +9,6 @@ cover:
 
 Фотограф - \[id1623910|Klimenti Bulygin\]
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456239667.jpg)
+![Additional Photo](images/456239667.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456239668.jpg)
+![Additional Photo](images/456239668.jpg)

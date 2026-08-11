@@ -19,18 +19,18 @@ cover:
 
 Улочки Кито на фото.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240831.jpg)
+![Additional Photo](images/456240831.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240832.jpg)
+![Additional Photo](images/456240832.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240833.jpg)
+![Additional Photo](images/456240833.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240834.jpg)
+![Additional Photo](images/456240834.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240835.jpg)
+![Additional Photo](images/456240835.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240836.jpg)
+![Additional Photo](images/456240836.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240837.jpg)
+![Additional Photo](images/456240837.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240838.jpg)
+![Additional Photo](images/456240838.jpg)

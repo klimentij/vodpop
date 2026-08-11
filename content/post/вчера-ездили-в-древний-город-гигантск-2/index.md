@@ -11,8 +11,8 @@ cover:
 
 <!--more--> ских сооружений, часть из них - в натуральную величину. Музей настолько большой, что в стоимость билета входит велосипед, на котором можно за полдня объездить территорию.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/311778250-1.jpg)
+![Additional Photo](images/311778250-1.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/311778293-1.jpg)
+![Additional Photo](images/311778293-1.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/311778311-1.jpg)
+![Additional Photo](images/311778311-1.jpg)

@@ -49,18 +49,18 @@ cover:
 
 Потом такие моменты повторялись, и вывод простой - по таким дорожкам проще ездить ночью, когда все водители включают хотя бы ближний свет, и можно увидеть блики света из-за поворота. А днем каждый поворот - это русская рулетка. Но виды - это нечто! Фотографировать было сложно, останавливаться просто негде, поэтому большую часть запоминали глазами. Но нам очень понравилось, и для любителей экстрима однозначно в копилку интересных треков для вождения.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241179.jpg)
+![Additional Photo](images/456241179.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241180.jpg)
+![Additional Photo](images/456241180.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241181.jpg)
+![Additional Photo](images/456241181.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241182.jpg)
+![Additional Photo](images/456241182.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241183.jpg)
+![Additional Photo](images/456241183.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241184.jpg)
+![Additional Photo](images/456241184.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241185.jpg)
+![Additional Photo](images/456241185.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241186.jpg)
+![Additional Photo](images/456241186.jpg)

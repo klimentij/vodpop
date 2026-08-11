@@ -9,6 +9,6 @@ cover:
 
 \- гидроэлектростанции (78%) - ветер (10%) - геотермальные источники (10%) - солнечная энергия и биомасса (1%) Есть, чему поучиться.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240499.jpg)
+![Additional Photo](images/456240499.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240500.jpg)
+![Additional Photo](images/456240500.jpg)

@@ -9,6 +9,6 @@ cover:
 
 Угольная электростанция на о. Ламма обеспечивает электричеством весь о. Гонконг. А еще они установили на горе огромный демонстрационный "ветряк": обещают постепенно заменять уголь на ветер
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/316579006-1.jpg)
+![Additional Photo](images/316579006-1.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/316579007-1.jpg)
+![Additional Photo](images/316579007-1.jpg)

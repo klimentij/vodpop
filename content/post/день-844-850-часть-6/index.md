@@ -29,12 +29,12 @@ cover:
 
 Решили не продолжать автостоп в ночь, мы остановились в самом дешевом хостеле, что разрушил слухи о том, что в Чили и Аргентине не любят топить помещения: там пекло так, что если дать нам веник и ведро воды, то мы смогли бы попариться.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241220.jpg)
+![Additional Photo](images/456241220.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241221.jpg)
+![Additional Photo](images/456241221.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241222.jpg)
+![Additional Photo](images/456241222.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241223.jpg)
+![Additional Photo](images/456241223.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241224.jpg)
+![Additional Photo](images/456241224.jpg)

@@ -27,6 +27,6 @@ cover:
 
 Куда дороже у нас с Климом выходит готовить. И не то чтобы мы покупали какие-то диковинные продукты, просто зашел на рынок - бац, и 50$ как не бывало. И едим это 3 дня максимум. А если питаться только в кафешках, то получается где-то 10$ в день на двоих. Непонятная фигня)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240871.jpg)
+![Additional Photo](images/456240871.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456240872.jpg)
+![Additional Photo](images/456240872.jpg)

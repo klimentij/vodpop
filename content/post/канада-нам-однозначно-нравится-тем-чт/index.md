@@ -13,6 +13,6 @@ cover:
 
 Единственный минус, что мы приехали в межсезонье нац.парков, и потому тут все закрыто. Нас постоянно сопровождает надпись "closed for season"...Но мы не грустим, ездим по всем нац.паркам бесплатно в гордом одиночестве и чувствуем себя в своей стихии.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/412841563.jpg)
+![Additional Photo](images/412841563.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/412841564.jpg)
+![Additional Photo](images/412841564.jpg)

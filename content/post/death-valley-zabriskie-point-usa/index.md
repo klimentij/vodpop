@@ -11,10 +11,10 @@ cover:
 
 <!--more--> остоящие из 20 мулов, использовались для транспортировки буры из ее горных месторождений в Долине Смерти.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456239554.jpg)
+![Additional Photo](images/456239554.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456239555.jpg)
+![Additional Photo](images/456239555.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456239556.jpg)
+![Additional Photo](images/456239556.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456239557.jpg)
+![Additional Photo](images/456239557.jpg)

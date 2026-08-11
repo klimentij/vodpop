@@ -11,8 +11,8 @@ cover:
 
 <!--more--> дорога, что мы проехали этот серпантин трижды. Честно, не такая уж она и страшная. Уверен, тот же МКАД в разы опаснее :)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/310568842-3.jpg)
+![Additional Photo](images/310568842-3.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/310568828-3.jpg)
+![Additional Photo](images/310568828-3.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/310568829-3.jpg)
+![Additional Photo](images/310568829-3.jpg)

@@ -63,18 +63,18 @@ cover:
 
 Пожалуй, описала я это слегка страшновато, но по факту мы испытывали нулевой уровень стресса, полностью уверенные в команде. Они выглядели и были профи, так что в своей безопасности мы не сомневались ни на секунду.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241270.jpg)
+![Additional Photo](images/456241270.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241271.jpg)
+![Additional Photo](images/456241271.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241272.jpg)
+![Additional Photo](images/456241272.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241273.jpg)
+![Additional Photo](images/456241273.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241274.jpg)
+![Additional Photo](images/456241274.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241275.jpg)
+![Additional Photo](images/456241275.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241276.jpg)
+![Additional Photo](images/456241276.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241277.jpg)
+![Additional Photo](images/456241277.jpg)

@@ -19,16 +19,16 @@ cover:
 
 Вход в церковь бесплатный, но за проход во внутренний дворик они просят dontation в 1 соль с человека (20 рублей). Но у меня осталось впечатление, что они могли бы попросить в 10 раз больше, и это все равно того бы стоило. Красиво.
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241194.jpg)
+![Additional Photo](images/456241194.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241195.jpg)
+![Additional Photo](images/456241195.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241196.jpg)
+![Additional Photo](images/456241196.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241197.jpg)
+![Additional Photo](images/456241197.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241198.jpg)
+![Additional Photo](images/456241198.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241199.jpg)
+![Additional Photo](images/456241199.jpg)
 
-![Additional Photo](https://vodpop.ru/wp-content/uploads/2023/07/456241200.jpg)
+![Additional Photo](images/456241200.jpg)

@@ -18,7 +18,7 @@ cover:
 
 Продолжение рассказа о том, как мы решили рожать в Аргентине.<!--more-->
 
-О том, как и почему мы выбрали именно Аргентину, читайте [в первой части статьи про роды](https://vodpop.ru/rodyi-v-argentine-moy-lichnyiy-opyit-i-nablyudeniya-chast-1/).
+О том, как и почему мы выбрали именно Аргентину, читайте [в первой части статьи про роды](/post/rodyi-v-argentine-moy-lichnyiy-opyit-i-nablyudeniya-chast-1/).
 
 ##### **Ведение беременности в Hospital Fernandez**
 
